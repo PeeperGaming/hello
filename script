@@ -1,0 +1,2756 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local UntitledGuiV1 = Instance.new("ScreenGui")
+local MainFrame = Instance.new("Frame")
+local TextLabel = Instance.new("TextLabel")
+local Skybox1 = Instance.new("TextButton")
+local Skybox2 = Instance.new("TextButton")
+local Decalspam1 = Instance.new("TextButton")
+local Decalspam2 = Instance.new("TextButton")
+local Particles1 = Instance.new("TextButton")
+local Particles2 = Instance.new("TextButton")
+local Party = Instance.new("TextButton")
+local SmoothParty = Instance.new("TextButton")
+local Message = Instance.new("TextButton")
+local Hint = Instance.new("TextButton")
+local KickAll = Instance.new("TextButton")
+local FireAll = Instance.new("TextButton")
+local BecomeEverythingBlack = Instance.new("TextButton")
+local LaysGui = Instance.new("TextButton")
+local UITextSizeConstraint = Instance.new("UITextSizeConstraint")
+local g00byd0l4nTheme = Instance.new("TextButton")
+local EagleRebornedTheme = Instance.new("TextButton")
+local g00byd0lanTheme = Instance.new("TextButton")
+local _1x1x1x1Theme = Instance.new("TextButton")
+local LifeinanElevator = Instance.new("TextButton")
+local ParadiseFalls = Instance.new("TextButton")
+local TextLabel_2 = Instance.new("TextLabel")
+local DestroyAllParticles = Instance.new("TextButton")
+local StopAll = Instance.new("TextButton")
+local c00lkiddSkybox = Instance.new("TextButton")
+local UITextSizeConstraint_2 = Instance.new("UITextSizeConstraint")
+local c00lkiddDecal = Instance.new("TextButton")
+local UITextSizeConstraint_3 = Instance.new("UITextSizeConstraint")
+local c00lkiddParticles = Instance.new("TextButton")
+local UITextSizeConstraint_4 = Instance.new("UITextSizeConstraint")
+local Lain = Instance.new("TextButton")
+local UITextSizeConstraint_5 = Instance.new("UITextSizeConstraint")
+local kr1ptkidddGuiV2 = Instance.new("TextButton")
+local UITextSizeConstraint_6 = Instance.new("UITextSizeConstraint")
+local Spawn100000000QIParts = Instance.new("TextButton")
+local UITextSizeConstraint_7 = Instance.new("UITextSizeConstraint")
+local c00lkiddifyGui = Instance.new("TextButton")
+local UITextSizeConstraint_8 = Instance.new("UITextSizeConstraint")
+local spataamusic = Instance.new("TextButton")
+local UITextSizeConstraint_9 = Instance.new("UITextSizeConstraint")
+local BallRoll = Instance.new("TextButton")
+local UITextSizeConstraint_10 = Instance.new("UITextSizeConstraint")
+
+--Properties:
+
+UntitledGuiV1.Name = "UntitledGuiV1"
+UntitledGuiV1.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+UntitledGuiV1.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+UntitledGuiV1.ResetOnSpawn = false
+
+MainFrame.Name = "MainFrame"
+MainFrame.Parent = UntitledGuiV1
+MainFrame.Active = true
+MainFrame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+MainFrame.BorderColor3 = Color3.fromRGB(0, 170, 0)
+MainFrame.BorderSizePixel = 3
+MainFrame.Position = UDim2.new(0.161580831, 0, 0.0790211633, 0)
+MainFrame.Size = UDim2.new(0.312304795, 0, 0.840148628, 0)
+MainFrame.ZIndex = 5
+
+TextLabel.Parent = MainFrame
+TextLabel.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderColor3 = Color3.fromRGB(0, 170, 0)
+TextLabel.BorderSizePixel = 3
+TextLabel.Size = UDim2.new(1.00000012, 0, 0.0560472012, 0)
+TextLabel.Font = Enum.Font.SourceSansBold
+TextLabel.Text = "Untitled Gui (by g00byd0l4n)"
+TextLabel.TextColor3 = Color3.fromRGB(0, 170, 0)
+TextLabel.TextScaled = true
+TextLabel.TextSize = 14.000
+TextLabel.TextWrapped = true
+
+Skybox1.Name = "Skybox1"
+Skybox1.Parent = MainFrame
+Skybox1.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Skybox1.BorderColor3 = Color3.fromRGB(0, 170, 0)
+Skybox1.BorderSizePixel = 3
+Skybox1.Position = UDim2.new(0.0220000017, 0, 0.0737463161, 0)
+Skybox1.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+Skybox1.Font = Enum.Font.SourceSansBold
+Skybox1.Text = "Skybox1"
+Skybox1.TextColor3 = Color3.fromRGB(0, 170, 0)
+Skybox1.TextScaled = true
+Skybox1.TextSize = 14.000
+Skybox1.TextWrapped = true
+
+Skybox2.Name = "Skybox2"
+Skybox2.Parent = MainFrame
+Skybox2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Skybox2.BorderColor3 = Color3.fromRGB(0, 170, 0)
+Skybox2.BorderSizePixel = 3
+Skybox2.Position = UDim2.new(0.514846683, 0, 0.0737463161, 0)
+Skybox2.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+Skybox2.Font = Enum.Font.SourceSansBold
+Skybox2.Text = "Skybox2"
+Skybox2.TextColor3 = Color3.fromRGB(0, 170, 0)
+Skybox2.TextScaled = true
+Skybox2.TextSize = 14.000
+Skybox2.TextWrapped = true
+
+Decalspam1.Name = "Decalspam1"
+Decalspam1.Parent = MainFrame
+Decalspam1.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Decalspam1.BorderColor3 = Color3.fromRGB(0, 170, 0)
+Decalspam1.BorderSizePixel = 3
+Decalspam1.Position = UDim2.new(0.0208466817, 0, 0.160766974, 0)
+Decalspam1.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+Decalspam1.Font = Enum.Font.SourceSansBold
+Decalspam1.Text = "Decalspam1"
+Decalspam1.TextColor3 = Color3.fromRGB(0, 170, 0)
+Decalspam1.TextScaled = true
+Decalspam1.TextSize = 14.000
+Decalspam1.TextWrapped = true
+
+Decalspam2.Name = "Decalspam2"
+Decalspam2.Parent = MainFrame
+Decalspam2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Decalspam2.BorderColor3 = Color3.fromRGB(0, 170, 0)
+Decalspam2.BorderSizePixel = 3
+Decalspam2.Position = UDim2.new(0.514846683, 0, 0.160766974, 0)
+Decalspam2.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+Decalspam2.Font = Enum.Font.SourceSansBold
+Decalspam2.Text = "Decalspam2"
+Decalspam2.TextColor3 = Color3.fromRGB(0, 170, 0)
+Decalspam2.TextScaled = true
+Decalspam2.TextSize = 14.000
+Decalspam2.TextWrapped = true
+
+Particles1.Name = "Particles1"
+Particles1.Parent = MainFrame
+Particles1.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Particles1.BorderColor3 = Color3.fromRGB(0, 170, 0)
+Particles1.BorderSizePixel = 3
+Particles1.Position = UDim2.new(0.0208466817, 0, 0.247787639, 0)
+Particles1.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+Particles1.Font = Enum.Font.SourceSansBold
+Particles1.Text = "Particles1"
+Particles1.TextColor3 = Color3.fromRGB(0, 170, 0)
+Particles1.TextScaled = true
+Particles1.TextSize = 14.000
+Particles1.TextWrapped = true
+
+Particles2.Name = "Particles2"
+Particles2.Parent = MainFrame
+Particles2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Particles2.BorderColor3 = Color3.fromRGB(0, 170, 0)
+Particles2.BorderSizePixel = 3
+Particles2.Position = UDim2.new(0.514846683, 0, 0.247787639, 0)
+Particles2.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+Particles2.Font = Enum.Font.SourceSansBold
+Particles2.Text = "Particles2"
+Particles2.TextColor3 = Color3.fromRGB(0, 170, 0)
+Particles2.TextScaled = true
+Particles2.TextSize = 14.000
+Particles2.TextWrapped = true
+
+Party.Name = "Party"
+Party.Parent = MainFrame
+Party.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Party.BorderColor3 = Color3.fromRGB(0, 170, 0)
+Party.BorderSizePixel = 3
+Party.Position = UDim2.new(0.0208466817, 0, 0.33480829, 0)
+Party.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+Party.Font = Enum.Font.SourceSansBold
+Party.Text = "Party"
+Party.TextColor3 = Color3.fromRGB(0, 170, 0)
+Party.TextScaled = true
+Party.TextSize = 14.000
+Party.TextWrapped = true
+
+SmoothParty.Name = "SmoothParty"
+SmoothParty.Parent = MainFrame
+SmoothParty.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+SmoothParty.BorderColor3 = Color3.fromRGB(0, 170, 0)
+SmoothParty.BorderSizePixel = 3
+SmoothParty.Position = UDim2.new(0.514846683, 0, 0.33480829, 0)
+SmoothParty.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+SmoothParty.Font = Enum.Font.SourceSansBold
+SmoothParty.Text = "Smooth Party"
+SmoothParty.TextColor3 = Color3.fromRGB(0, 170, 0)
+SmoothParty.TextScaled = true
+SmoothParty.TextSize = 14.000
+SmoothParty.TextWrapped = true
+
+Message.Name = "Message"
+Message.Parent = MainFrame
+Message.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Message.BorderColor3 = Color3.fromRGB(0, 170, 0)
+Message.BorderSizePixel = 3
+Message.Position = UDim2.new(0.0208466817, 0, 0.417404175, 0)
+Message.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+Message.Font = Enum.Font.SourceSansBold
+Message.Text = "Message"
+Message.TextColor3 = Color3.fromRGB(0, 170, 0)
+Message.TextScaled = true
+Message.TextSize = 14.000
+Message.TextWrapped = true
+
+Hint.Name = "Hint"
+Hint.Parent = MainFrame
+Hint.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Hint.BorderColor3 = Color3.fromRGB(0, 170, 0)
+Hint.BorderSizePixel = 3
+Hint.Position = UDim2.new(0.514846683, 0, 0.417404175, 0)
+Hint.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+Hint.Font = Enum.Font.SourceSansBold
+Hint.Text = "Hint"
+Hint.TextColor3 = Color3.fromRGB(0, 170, 0)
+Hint.TextScaled = true
+Hint.TextSize = 14.000
+Hint.TextWrapped = true
+
+KickAll.Name = "KickAll"
+KickAll.Parent = MainFrame
+KickAll.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+KickAll.BorderColor3 = Color3.fromRGB(0, 170, 0)
+KickAll.BorderSizePixel = 3
+KickAll.Position = UDim2.new(0.0208466817, 0, 0.501474977, 0)
+KickAll.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+KickAll.Font = Enum.Font.SourceSansBold
+KickAll.Text = "Kick All"
+KickAll.TextColor3 = Color3.fromRGB(0, 170, 0)
+KickAll.TextScaled = true
+KickAll.TextSize = 14.000
+KickAll.TextWrapped = true
+
+FireAll.Name = "FireAll"
+FireAll.Parent = MainFrame
+FireAll.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+FireAll.BorderColor3 = Color3.fromRGB(0, 170, 0)
+FireAll.BorderSizePixel = 3
+FireAll.Position = UDim2.new(0.514846683, 0, 0.501474977, 0)
+FireAll.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+FireAll.Font = Enum.Font.SourceSansBold
+FireAll.Text = "Fire All"
+FireAll.TextColor3 = Color3.fromRGB(0, 170, 0)
+FireAll.TextScaled = true
+FireAll.TextSize = 14.000
+FireAll.TextWrapped = true
+
+BecomeEverythingBlack.Name = "BecomeEverythingBlack"
+BecomeEverythingBlack.Parent = MainFrame
+BecomeEverythingBlack.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+BecomeEverythingBlack.BorderColor3 = Color3.fromRGB(0, 170, 0)
+BecomeEverythingBlack.BorderSizePixel = 3
+BecomeEverythingBlack.Position = UDim2.new(0.0208466202, 0, 0.585545778, 0)
+BecomeEverythingBlack.Size = UDim2.new(0.294251442, 0, 0.0678466111, 0)
+BecomeEverythingBlack.Font = Enum.Font.SourceSansBold
+BecomeEverythingBlack.Text = "Become Everything Black"
+BecomeEverythingBlack.TextColor3 = Color3.fromRGB(0, 170, 0)
+BecomeEverythingBlack.TextScaled = true
+BecomeEverythingBlack.TextSize = 14.000
+BecomeEverythingBlack.TextWrapped = true
+
+LaysGui.Name = "LaysGui"
+LaysGui.Parent = MainFrame
+LaysGui.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+LaysGui.BorderColor3 = Color3.fromRGB(0, 170, 0)
+LaysGui.BorderSizePixel = 3
+LaysGui.Position = UDim2.new(-0.422000021, 0, 0.401180029, 0)
+LaysGui.Rotation = -25.000
+LaysGui.Size = UDim2.new(0.400000036, 0, 0.0737463161, 0)
+LaysGui.Font = Enum.Font.SourceSansBold
+LaysGui.Text = "Lays Gui"
+LaysGui.TextColor3 = Color3.fromRGB(0, 170, 0)
+LaysGui.TextScaled = true
+LaysGui.TextSize = 14.000
+LaysGui.TextWrapped = true
+
+UITextSizeConstraint.Parent = LaysGui
+UITextSizeConstraint.MaxTextSize = 50
+
+g00byd0l4nTheme.Name = "g00byd0l4nTheme"
+g00byd0l4nTheme.Parent = MainFrame
+g00byd0l4nTheme.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+g00byd0l4nTheme.BorderColor3 = Color3.fromRGB(0, 170, 0)
+g00byd0l4nTheme.BorderSizePixel = 3
+g00byd0l4nTheme.Position = UDim2.new(0.0188466813, 0, 0.74483794, 0)
+g00byd0l4nTheme.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+g00byd0l4nTheme.Font = Enum.Font.SourceSansBold
+g00byd0l4nTheme.Text = "g00byd0l4n Theme"
+g00byd0l4nTheme.TextColor3 = Color3.fromRGB(0, 170, 0)
+g00byd0l4nTheme.TextScaled = true
+g00byd0l4nTheme.TextSize = 14.000
+g00byd0l4nTheme.TextWrapped = true
+
+EagleRebornedTheme.Name = "EagleRebornedTheme"
+EagleRebornedTheme.Parent = MainFrame
+EagleRebornedTheme.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+EagleRebornedTheme.BorderColor3 = Color3.fromRGB(0, 170, 0)
+EagleRebornedTheme.BorderSizePixel = 3
+EagleRebornedTheme.Position = UDim2.new(0.512846708, 0, 0.74483794, 0)
+EagleRebornedTheme.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+EagleRebornedTheme.Font = Enum.Font.SourceSansBold
+EagleRebornedTheme.Text = "Eagle Reborned Theme (Slowed bc coolest)"
+EagleRebornedTheme.TextColor3 = Color3.fromRGB(0, 170, 0)
+EagleRebornedTheme.TextScaled = true
+EagleRebornedTheme.TextSize = 14.000
+EagleRebornedTheme.TextWrapped = true
+
+g00byd0lanTheme.Name = "g00byd0lanTheme"
+g00byd0lanTheme.Parent = MainFrame
+g00byd0lanTheme.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+g00byd0lanTheme.BorderColor3 = Color3.fromRGB(0, 170, 0)
+g00byd0lanTheme.BorderSizePixel = 3
+g00byd0lanTheme.Position = UDim2.new(0.0188466813, 0, 0.833333433, 0)
+g00byd0lanTheme.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+g00byd0lanTheme.Font = Enum.Font.SourceSansBold
+g00byd0lanTheme.Text = "g00byd0lan Theme"
+g00byd0lanTheme.TextColor3 = Color3.fromRGB(0, 170, 0)
+g00byd0lanTheme.TextScaled = true
+g00byd0lanTheme.TextSize = 14.000
+g00byd0lanTheme.TextWrapped = true
+
+_1x1x1x1Theme.Name = "1x1x1x1Theme"
+_1x1x1x1Theme.Parent = MainFrame
+_1x1x1x1Theme.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+_1x1x1x1Theme.BorderColor3 = Color3.fromRGB(0, 170, 0)
+_1x1x1x1Theme.BorderSizePixel = 3
+_1x1x1x1Theme.Position = UDim2.new(0.512846708, 0, 0.833333433, 0)
+_1x1x1x1Theme.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+_1x1x1x1Theme.Font = Enum.Font.SourceSansBold
+_1x1x1x1Theme.Text = "1x1x1x1 Theme"
+_1x1x1x1Theme.TextColor3 = Color3.fromRGB(0, 170, 0)
+_1x1x1x1Theme.TextScaled = true
+_1x1x1x1Theme.TextSize = 14.000
+_1x1x1x1Theme.TextWrapped = true
+
+LifeinanElevator.Name = "LifeinanElevator"
+LifeinanElevator.Parent = MainFrame
+LifeinanElevator.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+LifeinanElevator.BorderColor3 = Color3.fromRGB(0, 170, 0)
+LifeinanElevator.BorderSizePixel = 3
+LifeinanElevator.Position = UDim2.new(0.0188466813, 0, 0.917404234, 0)
+LifeinanElevator.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+LifeinanElevator.Font = Enum.Font.SourceSansBold
+LifeinanElevator.Text = "Life in an Elevator"
+LifeinanElevator.TextColor3 = Color3.fromRGB(0, 170, 0)
+LifeinanElevator.TextScaled = true
+LifeinanElevator.TextSize = 14.000
+LifeinanElevator.TextWrapped = true
+
+ParadiseFalls.Name = "ParadiseFalls"
+ParadiseFalls.Parent = MainFrame
+ParadiseFalls.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+ParadiseFalls.BorderColor3 = Color3.fromRGB(0, 170, 0)
+ParadiseFalls.BorderSizePixel = 3
+ParadiseFalls.Position = UDim2.new(0.512846708, 0, 0.917404234, 0)
+ParadiseFalls.Size = UDim2.new(0.466000021, 0, 0.0678466111, 0)
+ParadiseFalls.Font = Enum.Font.SourceSansBold
+ParadiseFalls.Text = "Paradise Falls"
+ParadiseFalls.TextColor3 = Color3.fromRGB(0, 170, 0)
+ParadiseFalls.TextScaled = true
+ParadiseFalls.TextSize = 14.000
+ParadiseFalls.TextWrapped = true
+
+TextLabel_2.Parent = MainFrame
+TextLabel_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_2.BackgroundTransparency = 1.000
+TextLabel_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.Position = UDim2.new(0.0208466817, 0, 0.662241936, 0)
+TextLabel_2.Size = UDim2.new(0.95600003, 0, 0.0737463161, 0)
+TextLabel_2.Font = Enum.Font.SourceSansBold
+TextLabel_2.Text = "Sounds"
+TextLabel_2.TextColor3 = Color3.fromRGB(0, 170, 0)
+TextLabel_2.TextScaled = true
+TextLabel_2.TextSize = 14.000
+TextLabel_2.TextWrapped = true
+
+DestroyAllParticles.Name = "DestroyAllParticles"
+DestroyAllParticles.Parent = MainFrame
+DestroyAllParticles.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+DestroyAllParticles.BorderColor3 = Color3.fromRGB(0, 170, 0)
+DestroyAllParticles.BorderSizePixel = 3
+DestroyAllParticles.Position = UDim2.new(0.353375256, 0, 0.585545778, 0)
+DestroyAllParticles.Size = UDim2.new(0.294251412, 0, 0.0678466111, 0)
+DestroyAllParticles.Font = Enum.Font.SourceSansBold
+DestroyAllParticles.Text = "Destroy All Particles"
+DestroyAllParticles.TextColor3 = Color3.fromRGB(0, 170, 0)
+DestroyAllParticles.TextScaled = true
+DestroyAllParticles.TextSize = 14.000
+DestroyAllParticles.TextWrapped = true
+
+StopAll.Name = "StopAll"
+StopAll.Parent = MainFrame
+StopAll.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+StopAll.BorderColor3 = Color3.fromRGB(0, 170, 0)
+StopAll.BorderSizePixel = 3
+StopAll.Position = UDim2.new(0.682595491, 0, 0.585545778, 0)
+StopAll.Size = UDim2.new(0.294251353, 0, 0.0678466111, 0)
+StopAll.Font = Enum.Font.SourceSansBold
+StopAll.Text = "Stop all Sounds"
+StopAll.TextColor3 = Color3.fromRGB(0, 170, 0)
+StopAll.TextScaled = true
+StopAll.TextSize = 14.000
+StopAll.TextWrapped = true
+
+c00lkiddSkybox.Name = "c00lkidd Skybox"
+c00lkiddSkybox.Parent = MainFrame
+c00lkiddSkybox.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+c00lkiddSkybox.BorderColor3 = Color3.fromRGB(0, 170, 0)
+c00lkiddSkybox.BorderSizePixel = 3
+c00lkiddSkybox.Position = UDim2.new(1.02400005, 0, 0.0663716868, 0)
+c00lkiddSkybox.Rotation = 25.000
+c00lkiddSkybox.Size = UDim2.new(0.400000036, 0, 0.0737463161, 0)
+c00lkiddSkybox.Font = Enum.Font.SourceSansBold
+c00lkiddSkybox.Text = "c00lkidd Skybox"
+c00lkiddSkybox.TextColor3 = Color3.fromRGB(0, 170, 0)
+c00lkiddSkybox.TextScaled = true
+c00lkiddSkybox.TextSize = 14.000
+c00lkiddSkybox.TextWrapped = true
+
+UITextSizeConstraint_2.Parent = c00lkiddSkybox
+UITextSizeConstraint_2.MaxTextSize = 33
+
+c00lkiddDecal.Name = "c00lkidd Decal"
+c00lkiddDecal.Parent = MainFrame
+c00lkiddDecal.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+c00lkiddDecal.BorderColor3 = Color3.fromRGB(0, 170, 0)
+c00lkiddDecal.BorderSizePixel = 3
+c00lkiddDecal.Position = UDim2.new(1.02400005, 0, 0.174041316, 0)
+c00lkiddDecal.Rotation = 25.000
+c00lkiddDecal.Size = UDim2.new(0.400000036, 0, 0.0737463161, 0)
+c00lkiddDecal.Font = Enum.Font.SourceSansBold
+c00lkiddDecal.Text = "c00lkidd Decal"
+c00lkiddDecal.TextColor3 = Color3.fromRGB(0, 170, 0)
+c00lkiddDecal.TextScaled = true
+c00lkiddDecal.TextSize = 14.000
+c00lkiddDecal.TextWrapped = true
+
+UITextSizeConstraint_3.Parent = c00lkiddDecal
+UITextSizeConstraint_3.MaxTextSize = 38
+
+c00lkiddParticles.Name = "c00lkidd Particles"
+c00lkiddParticles.Parent = MainFrame
+c00lkiddParticles.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+c00lkiddParticles.BorderColor3 = Color3.fromRGB(0, 170, 0)
+c00lkiddParticles.BorderSizePixel = 3
+c00lkiddParticles.Position = UDim2.new(1.02400005, 0, 0.284660786, 0)
+c00lkiddParticles.Rotation = 25.000
+c00lkiddParticles.Size = UDim2.new(0.400000036, 0, 0.0737463161, 0)
+c00lkiddParticles.Font = Enum.Font.SourceSansBold
+c00lkiddParticles.Text = "c00lkidd Particles"
+c00lkiddParticles.TextColor3 = Color3.fromRGB(0, 170, 0)
+c00lkiddParticles.TextScaled = true
+c00lkiddParticles.TextSize = 14.000
+c00lkiddParticles.TextWrapped = true
+
+UITextSizeConstraint_4.Parent = c00lkiddParticles
+UITextSizeConstraint_4.MaxTextSize = 31
+
+Lain.Name = "Lain"
+Lain.Parent = MainFrame
+Lain.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Lain.BorderColor3 = Color3.fromRGB(0, 170, 0)
+Lain.BorderSizePixel = 3
+Lain.Position = UDim2.new(-0.422000021, 0, 0.0663716868, 0)
+Lain.Rotation = -25.000
+Lain.Size = UDim2.new(0.400000036, 0, 0.0737463161, 0)
+Lain.Font = Enum.Font.SourceSansBold
+Lain.Text = "Lain"
+Lain.TextColor3 = Color3.fromRGB(0, 170, 0)
+Lain.TextScaled = true
+Lain.TextSize = 14.000
+Lain.TextWrapped = true
+
+UITextSizeConstraint_5.Parent = Lain
+UITextSizeConstraint_5.MaxTextSize = 49
+
+kr1ptkidddGuiV2.Name = "kr1ptkiddd Gui V2"
+kr1ptkidddGuiV2.Parent = MainFrame
+kr1ptkidddGuiV2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+kr1ptkidddGuiV2.BorderColor3 = Color3.fromRGB(0, 170, 0)
+kr1ptkidddGuiV2.BorderSizePixel = 3
+kr1ptkidddGuiV2.Position = UDim2.new(-0.422000021, 0, 0.175516278, 0)
+kr1ptkidddGuiV2.Rotation = -25.000
+kr1ptkidddGuiV2.Size = UDim2.new(0.400000036, 0, 0.0737463161, 0)
+kr1ptkidddGuiV2.Font = Enum.Font.SourceSansBold
+kr1ptkidddGuiV2.Text = "kr1ptkiddd Gui V2"
+kr1ptkidddGuiV2.TextColor3 = Color3.fromRGB(0, 170, 0)
+kr1ptkidddGuiV2.TextScaled = true
+kr1ptkidddGuiV2.TextSize = 14.000
+kr1ptkidddGuiV2.TextWrapped = true
+
+UITextSizeConstraint_6.Parent = kr1ptkidddGuiV2
+UITextSizeConstraint_6.MaxTextSize = 31
+
+Spawn100000000QIParts.Name = "Spawn100000000QI Parts"
+Spawn100000000QIParts.Parent = MainFrame
+Spawn100000000QIParts.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Spawn100000000QIParts.BorderColor3 = Color3.fromRGB(0, 170, 0)
+Spawn100000000QIParts.BorderSizePixel = 3
+Spawn100000000QIParts.Position = UDim2.new(-0.422000021, 0, 0.28761068, 0)
+Spawn100000000QIParts.Rotation = -25.000
+Spawn100000000QIParts.Size = UDim2.new(0.400000036, 0, 0.0737463161, 0)
+Spawn100000000QIParts.Font = Enum.Font.SourceSansBold
+Spawn100000000QIParts.Text = "Spawn 100000000QI Parts"
+Spawn100000000QIParts.TextColor3 = Color3.fromRGB(0, 170, 0)
+Spawn100000000QIParts.TextScaled = true
+Spawn100000000QIParts.TextSize = 14.000
+Spawn100000000QIParts.TextWrapped = true
+
+UITextSizeConstraint_7.Parent = Spawn100000000QIParts
+UITextSizeConstraint_7.MaxTextSize = 50
+
+c00lkiddifyGui.Name = "c00lkiddifyGui"
+c00lkiddifyGui.Parent = MainFrame
+c00lkiddifyGui.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+c00lkiddifyGui.BorderColor3 = Color3.fromRGB(0, 170, 0)
+c00lkiddifyGui.BorderSizePixel = 3
+c00lkiddifyGui.Position = UDim2.new(1.02400005, 0, 0.401180029, 0)
+c00lkiddifyGui.Rotation = 25.000
+c00lkiddifyGui.Size = UDim2.new(0.400000036, 0, 0.0737463161, 0)
+c00lkiddifyGui.Font = Enum.Font.SourceSansBold
+c00lkiddifyGui.Text = "c00lkiddify Gui"
+c00lkiddifyGui.TextColor3 = Color3.fromRGB(0, 170, 0)
+c00lkiddifyGui.TextScaled = true
+c00lkiddifyGui.TextSize = 14.000
+c00lkiddifyGui.TextWrapped = true
+
+UITextSizeConstraint_8.Parent = c00lkiddifyGui
+UITextSizeConstraint_8.MaxTextSize = 37
+
+spataamusic.Name = "spataamusic"
+spataamusic.Parent = MainFrame
+spataamusic.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+spataamusic.BorderColor3 = Color3.fromRGB(0, 170, 0)
+spataamusic.BorderSizePixel = 3
+spataamusic.Position = UDim2.new(1.02400005, 0, 0.507374704, 0)
+spataamusic.Rotation = 25.000
+spataamusic.Size = UDim2.new(0.400000036, 0, 0.0737463161, 0)
+spataamusic.Font = Enum.Font.SourceSansBold
+spataamusic.Text = "esh esh  spataaa music"
+spataamusic.TextColor3 = Color3.fromRGB(0, 170, 0)
+spataamusic.TextScaled = true
+spataamusic.TextSize = 14.000
+spataamusic.TextWrapped = true
+
+UITextSizeConstraint_9.Parent = spataamusic
+UITextSizeConstraint_9.MaxTextSize = 50
+
+BallRoll.Name = "BallRoll"
+BallRoll.Parent = MainFrame
+BallRoll.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+BallRoll.BorderColor3 = Color3.fromRGB(0, 170, 0)
+BallRoll.BorderSizePixel = 3
+BallRoll.Position = UDim2.new(-0.422000021, 0, 0.510324597, 0)
+BallRoll.Rotation = -25.000
+BallRoll.Size = UDim2.new(0.400000036, 0, 0.0737463161, 0)
+BallRoll.Font = Enum.Font.SourceSansBold
+BallRoll.Text = "FE Ball Roll (dont work on mobile)"
+BallRoll.TextColor3 = Color3.fromRGB(0, 170, 0)
+BallRoll.TextScaled = true
+BallRoll.TextSize = 14.000
+BallRoll.TextWrapped = true
+
+UITextSizeConstraint_10.Parent = BallRoll
+UITextSizeConstraint_10.MaxTextSize = 50
+
+-- Scripts:
+
+local function IIUY_fake_script() -- MainFrame.LocalScript 
+	local script = Instance.new('LocalScript', MainFrame)
+
+	script.Parent.Draggable = true
+end
+coroutine.wrap(IIUY_fake_script)()
+local function KNMB_fake_script() -- Skybox1.Script 
+	local script = Instance.new('Script', Skybox1)
+
+	local button = script.Parent
+	local Lighting = game:GetService("Lighting")
+	
+	local skyboxId = "rbxassetid://100091122003498" 
+	
+	button.MouseButton1Click:Connect(function()
+		for _, v in pairs(Lighting:GetChildren()) do
+			if v:IsA("Sky") then
+				v:Destroy()
+			end
+		end
+		
+		local sky = Instance.new("Sky")
+		sky.SkyboxBk = skyboxId
+		sky.SkyboxDn = skyboxId
+		sky.SkyboxFt = skyboxId
+		sky.SkyboxLf = skyboxId
+		sky.SkyboxRt = skyboxId
+		sky.SkyboxUp = skyboxId
+		sky.Parent = Lighting
+	end)
+	
+end
+coroutine.wrap(KNMB_fake_script)()
+local function VMTVLLW_fake_script() -- Skybox2.Script 
+	local script = Instance.new('Script', Skybox2)
+
+	local button = script.Parent
+	local Lighting = game:GetService("Lighting")
+	
+	local skyboxId = "rbxassetid://121672824605812" 
+	
+	button.MouseButton1Click:Connect(function()
+		for _, v in pairs(Lighting:GetChildren()) do
+			if v:IsA("Sky") then
+				v:Destroy()
+			end
+		end
+		
+		local sky = Instance.new("Sky")
+		sky.SkyboxBk = skyboxId
+		sky.SkyboxDn = skyboxId
+		sky.SkyboxFt = skyboxId
+		sky.SkyboxLf = skyboxId
+		sky.SkyboxRt = skyboxId
+		sky.SkyboxUp = skyboxId
+		sky.Parent = Lighting
+	end)
+	
+end
+coroutine.wrap(VMTVLLW_fake_script)()
+local function GPHS_fake_script() -- Decalspam1.Script 
+	local script = Instance.new('Script', Decalspam1)
+
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	local imageId = "rbxassetid://100091122003498"
+	
+	local faces = {"Front", "Back", "Top", "Bottom", "Left", "Right"}
+	
+	button.MouseButton1Click:Connect(function()
+		for _, part in pairs(workspace:GetDescendants()) do
+			if part:IsA("BasePart") and part:IsDescendantOf(workspace) then
+				for _, face in ipairs(faces) do
+					local decal = Instance.new("Decal")
+					decal.Face = Enum.NormalId[face]
+					decal.Texture = imageId
+					decal.Parent = part
+				end
+			end
+		end
+	end)
+	
+end
+coroutine.wrap(GPHS_fake_script)()
+local function RGZT_fake_script() -- Decalspam2.Script 
+	local script = Instance.new('Script', Decalspam2)
+
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	local imageId = "rbxassetid://121672824605812"
+	
+	local faces = {"Front", "Back", "Top", "Bottom", "Left", "Right"}
+	
+	button.MouseButton1Click:Connect(function()
+		for _, part in pairs(workspace:GetDescendants()) do
+			if part:IsA("BasePart") and part:IsDescendantOf(workspace) then
+				for _, face in ipairs(faces) do
+					local decal = Instance.new("Decal")
+					decal.Face = Enum.NormalId[face]
+					decal.Texture = imageId
+					decal.Parent = part
+				end
+			end
+		end
+	end)
+	
+end
+coroutine.wrap(RGZT_fake_script)()
+local function ZMKCO_fake_script() -- Particles1.Script 
+	local script = Instance.new('Script', Particles1)
+
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	
+	local imageId = "rbxassetid://100091122003498"
+	
+	button.MouseButton1Click:Connect(function()
+		for _, player in pairs(Players:GetPlayers()) do
+			local character = player.Character
+			if character then
+				local head = character:FindFirstChild("Head")
+				if head then
+					local emit = Instance.new("ParticleEmitter")
+					emit.Texture = imageId
+					emit.Rate = 200
+					emit.Parent = head
+				end
+			end
+		end
+	end)
+	
+end
+coroutine.wrap(ZMKCO_fake_script)()
+local function FEJZZ_fake_script() -- Particles2.Script 
+	local script = Instance.new('Script', Particles2)
+
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	
+	local imageId = "rbxassetid://121672824605812"
+	
+	button.MouseButton1Click:Connect(function()
+		for _, player in pairs(Players:GetPlayers()) do
+			local character = player.Character
+			if character then
+				local head = character:FindFirstChild("Head")
+				if head then
+					local emit = Instance.new("ParticleEmitter")
+					emit.Texture = imageId
+					emit.Rate = 200
+					emit.Parent = head
+				end
+			end
+		end
+	end)
+	
+end
+coroutine.wrap(FEJZZ_fake_script)()
+local function KPTVBF_fake_script() -- Party.Script 
+	local script = Instance.new('Script', Party)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local Lighting = game:GetService("Lighting")
+		local ColorCorrection = Instance.new("ColorCorrectionEffect", Lighting)
+		
+		function zigzag(X) 
+			return math.acos(math.cos(X*math.pi))/math.pi
+		end
+		
+		local Counter = 0
+		
+		Lighting.TimeOfDay = "12:00"
+		
+		while wait(0.5) do 
+			ColorCorrection.TintColor = Color3.fromHSV(zigzag(Counter),1,1)
+			Lighting.Ambient = Color3.fromHSV(zigzag(Counter),1,1)
+			Counter += 0.1
+		end
+	end)
+end
+coroutine.wrap(KPTVBF_fake_script)()
+local function HFNQCKT_fake_script() -- SmoothParty.Script 
+	local script = Instance.new('Script', SmoothParty)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local Lighting = game:GetService("Lighting")
+		local ColorCorrection = Instance.new("ColorCorrectionEffect", Lighting)
+		
+		function zigzag(X) 
+			return math.acos(math.cos(X*math.pi))/math.pi
+		end
+		
+		local Counter = 0
+		
+		Lighting.TimeOfDay = "12:00"
+		
+		while wait(0.1) do 
+			ColorCorrection.TintColor = Color3.fromHSV(zigzag(Counter),1,1)
+			Lighting.Ambient = Color3.fromHSV(zigzag(Counter),1,1)
+			Counter += 0.01
+		end
+	end)
+end
+coroutine.wrap(HFNQCKT_fake_script)()
+local function MATE_fake_script() -- Message.Script 
+	local script = Instance.new('Script', Message)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local msg = Instance.new("Message", workspace)
+		msg.Text = "This game got hax0red by g00byd0l4n!"
+		wait(3.5)
+		msg:Destroy()
+	end)
+end
+coroutine.wrap(MATE_fake_script)()
+local function PZUYODA_fake_script() -- Hint.Script 
+	local script = Instance.new('Script', Hint)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local msg = Instance.new("Hint", workspace)
+		msg.Text = "Team g00byd0l4n. Join Today!"
+		wait(3.5)
+		msg:Destroy()
+	end)
+end
+coroutine.wrap(PZUYODA_fake_script)()
+local function CYAA_fake_script() -- KickAll.Script 
+	local script = Instance.new('Script', KickAll)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		for _, b in pairs(game.Players:GetPlayers()) do
+			b:Kick("Team g00byd0l4n kicked you!!")
+		end
+	end)
+end
+coroutine.wrap(CYAA_fake_script)()
+local function HPBV_fake_script() -- FireAll.Script 
+	local script = Instance.new('Script', FireAll)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		for _, player in pairs(game.Players:GetPlayers()) do
+			local character = player.Character
+			if character then
+				local head = character:FindFirstChild("Head")
+				if head then
+					local emit = Instance.new("Fire", head)
+					emit.Size = 8
+				end
+			end
+		end
+	end)
+end
+coroutine.wrap(HPBV_fake_script)()
+local function JDRCMSX_fake_script() -- BecomeEverythingBlack.Script 
+	local script = Instance.new('Script', BecomeEverythingBlack)
+
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		for _, v in pairs(workspace:GetDescendants()) do
+			if v:IsA("BasePart") then
+				v.BrickColor = BrickColor.new("Really black")
+			end
+		end
+	end)
+	
+end
+coroutine.wrap(JDRCMSX_fake_script)()
+local function IQKRMM_fake_script() -- LaysGui.LocalScript 
+	local script = Instance.new('LocalScript', LaysGui)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local LaysGui = Instance.new("ScreenGui")
+		local MainFrame = Instance.new("Frame")
+		local sky = Instance.new("TextButton")
+		local TextLabel = Instance.new("TextLabel")
+		local decals = Instance.new("TextButton")
+		local particles = Instance.new("TextButton")
+		local sky_2 = Instance.new("TextButton")
+		local sky_3 = Instance.new("TextButton")
+		local sky_4 = Instance.new("TextButton")
+		local sky_5 = Instance.new("TextButton")
+		local sky_6 = Instance.new("TextButton")
+		local TextLabel_2 = Instance.new("TextLabel")
+		local UIAspectRatioConstraint = Instance.new("UIAspectRatioConstraint")
+		
+		--Properties:
+		
+		LaysGui.Name = "LaysGui"
+		LaysGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+		LaysGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+		
+		MainFrame.Name = "MainFrame"
+		MainFrame.Parent = LaysGui
+		MainFrame.BackgroundColor3 = Color3.fromRGB(255, 229, 99)
+		MainFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+		MainFrame.BorderSizePixel = 2
+		MainFrame.Position = UDim2.new(0.266708314, 0, 0.335811645, 0)
+		MainFrame.Size = UDim2.new(0.196752027, 0, 0.366790593, 0)
+		
+		sky.Name = "sky"
+		sky.Parent = MainFrame
+		sky.BackgroundColor3 = Color3.fromRGB(180, 162, 70)
+		sky.BorderColor3 = Color3.fromRGB(0, 0, 0)
+		sky.BorderSizePixel = 2
+		sky.Position = UDim2.new(0.0222222228, 0, 0.194343776, 0)
+		sky.Size = UDim2.new(0.450793654, 0, 0.13851352, 0)
+		sky.Font = Enum.Font.SourceSans
+		sky.Text = "Sky"
+		sky.TextColor3 = Color3.fromRGB(0, 0, 0)
+		sky.TextScaled = true
+		sky.TextSize = 14.000
+		sky.TextWrapped = true
+		
+		TextLabel.Parent = MainFrame
+		TextLabel.BackgroundColor3 = Color3.fromRGB(255, 229, 99)
+		TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+		TextLabel.BorderSizePixel = 2
+		TextLabel.Size = UDim2.new(1, 0, 0.168918923, 0)
+		TextLabel.Font = Enum.Font.SourceSans
+		TextLabel.Text = "Lays Gui"
+		TextLabel.TextColor3 = Color3.fromRGB(0, 0, 0)
+		TextLabel.TextScaled = true
+		TextLabel.TextSize = 14.000
+		TextLabel.TextWrapped = true
+		
+		decals.Name = "decals"
+		decals.Parent = MainFrame
+		decals.BackgroundColor3 = Color3.fromRGB(180, 162, 70)
+		decals.BorderColor3 = Color3.fromRGB(0, 0, 0)
+		decals.BorderSizePixel = 2
+		decals.Position = UDim2.new(0.523809552, 0, 0.194343776, 0)
+		decals.Size = UDim2.new(0.450793654, 0, 0.13851352, 0)
+		decals.Font = Enum.Font.SourceSans
+		decals.Text = "Decalz"
+		decals.TextColor3 = Color3.fromRGB(0, 0, 0)
+		decals.TextScaled = true
+		decals.TextSize = 14.000
+		decals.TextWrapped = true
+		
+		particles.Name = "particles"
+		particles.Parent = MainFrame
+		particles.BackgroundColor3 = Color3.fromRGB(180, 162, 70)
+		particles.BorderColor3 = Color3.fromRGB(0, 0, 0)
+		particles.BorderSizePixel = 2
+		particles.Position = UDim2.new(0.0253968257, 0, 0.381225795, 0)
+		particles.Size = UDim2.new(0.450793654, 0, 0.13851352, 0)
+		particles.Font = Enum.Font.SourceSans
+		particles.Text = "Particles"
+		particles.TextColor3 = Color3.fromRGB(0, 0, 0)
+		particles.TextScaled = true
+		particles.TextSize = 14.000
+		particles.TextWrapped = true
+		
+		sky_2.Name = "sky"
+		sky_2.Parent = MainFrame
+		sky_2.BackgroundColor3 = Color3.fromRGB(180, 162, 70)
+		sky_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+		sky_2.BorderSizePixel = 2
+		sky_2.Position = UDim2.new(0.526984155, 0, 0.381225795, 0)
+		sky_2.Size = UDim2.new(0.450793654, 0, 0.13851352, 0)
+		sky_2.Font = Enum.Font.SourceSans
+		sky_2.Text = "Disco"
+		sky_2.TextColor3 = Color3.fromRGB(0, 0, 0)
+		sky_2.TextScaled = true
+		sky_2.TextSize = 14.000
+		sky_2.TextWrapped = true
+		
+		sky_3.Name = "sky"
+		sky_3.Parent = MainFrame
+		sky_3.BackgroundColor3 = Color3.fromRGB(180, 162, 70)
+		sky_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+		sky_3.BorderSizePixel = 2
+		sky_3.Position = UDim2.new(0.0222222228, 0, 0.552552521, 0)
+		sky_3.Size = UDim2.new(0.450793654, 0, 0.13851352, 0)
+		sky_3.Font = Enum.Font.SourceSans
+		sky_3.Text = "Message"
+		sky_3.TextColor3 = Color3.fromRGB(0, 0, 0)
+		sky_3.TextScaled = true
+		sky_3.TextSize = 14.000
+		sky_3.TextWrapped = true
+		
+		sky_4.Name = "sky"
+		sky_4.Parent = MainFrame
+		sky_4.BackgroundColor3 = Color3.fromRGB(180, 162, 70)
+		sky_4.BorderColor3 = Color3.fromRGB(0, 0, 0)
+		sky_4.BorderSizePixel = 2
+		sky_4.Position = UDim2.new(0.523809552, 0, 0.552552521, 0)
+		sky_4.Size = UDim2.new(0.450793654, 0, 0.13851352, 0)
+		sky_4.Font = Enum.Font.SourceSans
+		sky_4.Text = "Hint"
+		sky_4.TextColor3 = Color3.fromRGB(0, 0, 0)
+		sky_4.TextScaled = true
+		sky_4.TextSize = 14.000
+		sky_4.TextWrapped = true
+		
+		sky_5.Name = "sky"
+		sky_5.Parent = MainFrame
+		sky_5.BackgroundColor3 = Color3.fromRGB(180, 162, 70)
+		sky_5.BorderColor3 = Color3.fromRGB(0, 0, 0)
+		sky_5.BorderSizePixel = 2
+		sky_5.Position = UDim2.new(0.0253968257, 0, 0.72321105, 0)
+		sky_5.Size = UDim2.new(0.450793654, 0, 0.13851352, 0)
+		sky_5.Font = Enum.Font.SourceSans
+		sky_5.Text = "Music"
+		sky_5.TextColor3 = Color3.fromRGB(0, 0, 0)
+		sky_5.TextScaled = true
+		sky_5.TextSize = 14.000
+		sky_5.TextWrapped = true
+		
+		sky_6.Name = "sky"
+		sky_6.Parent = MainFrame
+		sky_6.BackgroundColor3 = Color3.fromRGB(180, 162, 70)
+		sky_6.BorderColor3 = Color3.fromRGB(0, 0, 0)
+		sky_6.BorderSizePixel = 2
+		sky_6.Position = UDim2.new(0.526984155, 0, 0.72321105, 0)
+		sky_6.Size = UDim2.new(0.450793654, 0, 0.13851352, 0)
+		sky_6.Font = Enum.Font.SourceSans
+		sky_6.Text = "g00by Theme"
+		sky_6.TextColor3 = Color3.fromRGB(0, 0, 0)
+		sky_6.TextScaled = true
+		sky_6.TextSize = 14.000
+		sky_6.TextWrapped = true
+		
+		TextLabel_2.Parent = MainFrame
+		TextLabel_2.BackgroundColor3 = Color3.fromRGB(255, 229, 99)
+		TextLabel_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+		TextLabel_2.BorderSizePixel = 2
+		TextLabel_2.Position = UDim2.new(0, 0, 0.895270288, 0)
+		TextLabel_2.Size = UDim2.new(1, 0, 0.104729727, 0)
+		TextLabel_2.Font = Enum.Font.SourceSans
+		TextLabel_2.Text = "by g00byd0l4n"
+		TextLabel_2.TextColor3 = Color3.fromRGB(0, 0, 0)
+		TextLabel_2.TextScaled = true
+		TextLabel_2.TextSize = 14.000
+		TextLabel_2.TextWrapped = true
+		
+		UIAspectRatioConstraint.Parent = MainFrame
+		UIAspectRatioConstraint.AspectRatio = 1.064
+		
+		-- Scripts:
+		
+		local function WZIS_fake_script() -- sky.Script 
+			local script = Instance.new('Script', sky)
+			
+			script.Parent.MouseButton1Click:Connect(function()
+				s = Instance.new("Sky")
+				s.Name = "Sky"
+				s.Parent = game.Lighting
+				s.SkyboxBk = "http://www.roblox.com/asset/?id=17846542728"
+				s.SkyboxDn = "http://www.roblox.com/asset/?id=17846542728"
+				s.SkyboxFt = "http://www.roblox.com/asset/?id=17846542728"
+				s.SkyboxLf = "http://www.roblox.com/asset/?id=17846542728"
+				s.SkyboxRt = "http://www.roblox.com/asset/?id=17846542728"
+				s.SkyboxUp = "http://www.roblox.com/asset/?id=17846542728"
+				game.Lighting.ClockTime = 12
+			end)
+		end
+		coroutine.wrap(WZIS_fake_script)()
+		local function AORJEN_fake_script() -- decals.Script 
+			local script = Instance.new('Script', decals)
+			
+			script.Parent.MouseButton1Click:Connect(function()
+				function exPro(root)
+					for _, v in pairs(root:GetDescendants()) do
+						if v:IsA("Decal") and v.Texture ~= "http://www.roblox.com/asset/?id=17846542728" then
+							v.Parent = nil
+						elseif v:IsA("BasePart") then
+							v.Material = "Plastic"
+							v.Transparency = 0
+							local One = Instance.new("Decal", v)
+							local Two = Instance.new("Decal", v)
+							local Three = Instance.new("Decal", v)
+							local Four = Instance.new("Decal", v)
+							local Five = Instance.new("Decal", v)
+							local Six = Instance.new("Decal", v)
+							One.Texture = "http://www.roblox.com/asset/?id=17846542728"
+							Two.Texture = "http://www.roblox.com/asset/?id=17846542728" 
+							Three.Texture = "http://www.roblox.com/asset/?id=17846542728" 
+							Four.Texture = "http://www.roblox.com/asset/?id=17846542728" 
+							Five.Texture = "http://www.roblox.com/asset/?id=17846542728" 
+							Six.Texture = "http://www.roblox.com/asset/?id=17846542728"
+							One.Face = "Front"
+							Two.Face = "Back"
+							Three.Face = "Right"
+							Four.Face = "Left"
+							Five.Face = "Top"
+							Six.Face = "Bottom"
+							if v.Name == "HumanoidRootPart" then
+								v.Transparency = 1
+							end
+						end
+						exPro(v)
+					end
+				end
+				function asdf(root)
+					for _, v in pairs(root:GetChildren()) do
+						asdf(v)
+					end
+				end
+				exPro(game.Workspace)
+				asdf(game.Workspace)
+			end)
+		end
+		coroutine.wrap(AORJEN_fake_script)()
+		local function OFNR_fake_script() -- particles.Script 
+			local script = Instance.new('Script', particles)
+			
+			script.Parent.MouseButton1Click:Connect(function()
+				for _, v in pairs(workspace:GetDescendants()) do
+					if v:FindFirstChild("HumanoidRootPart") or v:FindFirstChild("Humanoid") then return end
+					if v:IsA("BasePart") then
+						local emit = Instance.new("ParticleEmitter", v)
+						emit.Size = NumberSequence.new(4)
+						emit.Texture = "rbxassetid://17846542728"
+						emit.Rate = 500
+						emit.Speed = NumberRange.new(15, 20)
+					end
+				end
+			end)
+		end
+		coroutine.wrap(OFNR_fake_script)()
+		local function XKQQE_fake_script() -- sky_2.Script 
+			local script = Instance.new('Script', sky_2)
+			
+			script.Parent.MouseButton1Click:Connect(function()
+				local Lighting = game:GetService("Lighting")
+				local ColorCorrection = Instance.new("ColorCorrectionEffect", Lighting)
+				
+				function zigzag(X) 
+					return math.acos(math.cos(X*math.pi))/math.pi
+				end
+				
+				local Counter = 0
+				
+				Lighting.TimeOfDay = "12:00"
+				
+				while wait(0.2) do 
+					ColorCorrection.TintColor = Color3.fromHSV(zigzag(Counter),1,1)
+					Lighting.Ambient = Color3.fromHSV(zigzag(Counter),1,1)
+					Counter += 0.05
+				end
+			end)
+		end
+		coroutine.wrap(XKQQE_fake_script)()
+		local function CIMS_fake_script() -- sky_3.Script 
+			local script = Instance.new('Script', sky_3)
+			
+			script.Parent.MouseButton1Click:Connect(function()
+				while wait(0.3) do
+					local m = Instance.new("Message", workspace)
+					m.Text = "This game got hacked by Private Lays Gui!"
+					wait(0.3)
+					m:Destroy()
+				end
+			end)
+		end
+		coroutine.wrap(CIMS_fake_script)()
+		local function FSOPQ_fake_script() -- sky_4.Script 
+			local script = Instance.new('Script', sky_4)
+			
+			script.Parent.MouseButton1Click:Connect(function()
+				while wait(0.3) do
+					local m = Instance.new("Hint", workspace)
+					m.Text = "This game is backdoored now! Because of Lays Gui!!! HACK THIS GAME NOW!"
+					wait(0.3)
+					m:Destroy()
+				end
+			end)
+		end
+		coroutine.wrap(FSOPQ_fake_script)()
+		local function KKEBUWK_fake_script() -- sky_5.Script 
+			local script = Instance.new('Script', sky_5)
+			
+			script.Parent.MouseButton1Click:Connect(function()
+				s = Instance.new("Sound", workspace)
+				s:Play()
+				s.Looped = true
+				s.Volume = 3
+				s.PlaybackSpeed = 0.5
+				s.SoundId = "rbxassetid://1839247124"
+			end)
+		end
+		coroutine.wrap(KKEBUWK_fake_script)()
+		local function GFDGZS_fake_script() -- sky_6.Script 
+			local script = Instance.new('Script', sky_6)
+			
+			script.Parent.MouseButton1Click:Connect(function()
+				s = Instance.new("Sound", workspace)
+				s:Play()
+				s.Looped = true
+				s.Volume = 3
+				s.PlaybackSpeed = 0.75
+				s.SoundId = "rbxassetid://1847661821"
+			end)
+		end
+		coroutine.wrap(GFDGZS_fake_script)()
+		local function VOWGZUK_fake_script() -- MainFrame.UIDrag 
+			local script = Instance.new('LocalScript', MainFrame)
+			
+			-- Made by Real_IceyDev (@lceyDex) --
+			-- Simple UI dragger (PC Only/Any device that has a mouse) --
+			
+			local UIS = game:GetService('UserInputService')
+			local frame = script.Parent
+			local dragToggle = nil
+			local dragSpeed = 0.25
+			local dragStart = nil
+			local startPos = nil
+			
+			local function updateInput(input)
+				local delta = input.Position - dragStart
+				local position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X,
+					startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+				game:GetService('TweenService'):Create(frame, TweenInfo.new(dragSpeed), {Position = position}):Play()
+			end
+			
+			frame.InputBegan:Connect(function(input)
+				if (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) then 
+					dragToggle = true
+					dragStart = input.Position
+					startPos = frame.Position
+					input.Changed:Connect(function()
+						if input.UserInputState == Enum.UserInputState.End then
+							dragToggle = false
+						end
+					end)
+				end
+			end)
+			
+			UIS.InputChanged:Connect(function(input)
+				if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+					if dragToggle then
+						updateInput(input)
+					end
+				end
+			end)
+		end
+		coroutine.wrap(VOWGZUK_fake_script)()
+	end)
+end
+coroutine.wrap(IQKRMM_fake_script)()
+local function GSVBOLU_fake_script() -- g00byd0l4nTheme.Script 
+	local script = Instance.new('Script', g00byd0l4nTheme)
+
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	button.MouseButton1Click:Connect(function()
+		local sound = Instance.new("Sound")
+		sound.SoundId = "rbxassetid://1839247124"
+		sound.Volume = 1
+		sound.PlaybackSpeed = 0.6
+		sound.Looped = true
+		sound.Parent = workspace
+		
+		sound:Play()
+	end)
+	
+end
+coroutine.wrap(GSVBOLU_fake_script)()
+local function UKGJE_fake_script() -- EagleRebornedTheme.Script 
+	local script = Instance.new('Script', EagleRebornedTheme)
+
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	button.MouseButton1Click:Connect(function()
+		local sound = Instance.new("Sound")
+		sound.SoundId = "rbxassetid://1839246711"
+		sound.Volume = 2
+		sound.PlaybackSpeed = 1
+		sound.Looped = true
+		sound.Parent = workspace
+		
+		sound:Play()
+	end)
+	
+end
+coroutine.wrap(UKGJE_fake_script)()
+local function APCAYRZ_fake_script() -- g00byd0lanTheme.Script 
+	local script = Instance.new('Script', g00byd0lanTheme)
+
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	button.MouseButton1Click:Connect(function()
+		local sound = Instance.new("Sound")
+		sound.SoundId = "rbxassetid://1847661821"
+		sound.Volume = 1
+		sound.PlaybackSpeed = 0.95
+		sound.Looped = true
+		sound.Parent = workspace
+		
+		sound:Play()
+	end)
+	
+end
+coroutine.wrap(APCAYRZ_fake_script)()
+local function AOWQZZG_fake_script() -- _1x1x1x1Theme.Script 
+	local script = Instance.new('Script', _1x1x1x1Theme)
+
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	button.MouseButton1Click:Connect(function()
+		local sound = Instance.new("Sound")
+		sound.SoundId = "rbxassetid://139488665764275"
+		sound.Volume = 4
+		sound.PlaybackSpeed = 1
+		sound.Looped = true
+		sound.Parent = workspace
+		
+		sound:Play()
+	end)
+	
+end
+coroutine.wrap(AOWQZZG_fake_script)()
+local function MSRU_fake_script() -- LifeinanElevator.Script 
+	local script = Instance.new('Script', LifeinanElevator)
+
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	button.MouseButton1Click:Connect(function()
+		local sound = Instance.new("Sound")
+		sound.SoundId = "rbxassetid://1841647093"
+		sound.Volume = 2
+		sound.PlaybackSpeed = 0.6
+		sound.Looped = true
+		sound.Parent = workspace
+		
+		sound:Play()
+	end)
+	
+end
+coroutine.wrap(MSRU_fake_script)()
+local function KLNN_fake_script() -- ParadiseFalls.Script 
+	local script = Instance.new('Script', ParadiseFalls)
+
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	button.MouseButton1Click:Connect(function()
+		local sound = Instance.new("Sound")
+		sound.SoundId = "rbxassetid://1837879082"
+		sound.Volume = 2
+		sound.PlaybackSpeed = 0.6
+		sound.Looped = true
+		sound.Parent = workspace
+		
+		sound:Play()
+	end)
+	
+end
+coroutine.wrap(KLNN_fake_script)()
+local function JAZCR_fake_script() -- DestroyAllParticles.Script 
+	local script = Instance.new('Script', DestroyAllParticles)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		for _, v in pairs(game.Workspace:GetDescendants()) do
+			if v:IsA("ParticleEmitter") then
+				v:Destroy()
+			end
+		end
+	end)
+end
+coroutine.wrap(JAZCR_fake_script)()
+local function RWUUK_fake_script() -- StopAll.Script 
+	local script = Instance.new('Script', StopAll)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		for _, v in pairs(workspace:GetDescendants()) do
+			if v:IsA("Sound") then
+				v:Destroy()
+			end
+		end
+		
+		for _, v in pairs(game.SoundService:GetDescendants()) do
+			if v:IsA("Sound") then
+				v:Destroy()
+			end
+		end
+	end)
+end
+coroutine.wrap(RWUUK_fake_script)()
+local function UIJQSRT_fake_script() -- c00lkiddSkybox.Script 
+	local script = Instance.new('Script', c00lkiddSkybox)
+
+	local button = script.Parent
+	local Lighting = game:GetService("Lighting")
+	
+	local skyboxId = "rbxassetid://113683131806910" 
+	
+	button.MouseButton1Click:Connect(function()
+		for _, v in pairs(Lighting:GetChildren()) do
+			if v:IsA("Sky") then
+				v:Destroy()
+			end
+		end
+		
+		local sky = Instance.new("Sky")
+		sky.SkyboxBk = skyboxId
+		sky.SkyboxDn = skyboxId
+		sky.SkyboxFt = skyboxId
+		sky.SkyboxLf = skyboxId
+		sky.SkyboxRt = skyboxId
+		sky.SkyboxUp = skyboxId
+		sky.Parent = Lighting
+	end)
+	
+end
+coroutine.wrap(UIJQSRT_fake_script)()
+local function USNOFGB_fake_script() -- c00lkiddDecal.Script 
+	local script = Instance.new('Script', c00lkiddDecal)
+
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	local imageId = "rbxassetid://113683131806910"
+	
+	local faces = {"Front", "Back", "Top", "Bottom", "Left", "Right"}
+	
+	button.MouseButton1Click:Connect(function()
+		for _, part in pairs(workspace:GetDescendants()) do
+			if part:IsA("BasePart") and part:IsDescendantOf(workspace) then
+				for _, face in ipairs(faces) do
+					local decal = Instance.new("Decal")
+					decal.Face = Enum.NormalId[face]
+					decal.Texture = imageId
+					decal.Parent = part
+				end
+			end
+		end
+	end)
+	
+end
+coroutine.wrap(USNOFGB_fake_script)()
+local function GARV_fake_script() -- c00lkiddParticles.Script 
+	local script = Instance.new('Script', c00lkiddParticles)
+
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	
+	local imageId = "rbxassetid://113683131806910"
+	
+	button.MouseButton1Click:Connect(function()
+		for _, player in pairs(Players:GetPlayers()) do
+			local character = player.Character
+			if character then
+				local head = character:FindFirstChild("Head")
+				if head then
+					local emit = Instance.new("ParticleEmitter")
+					emit.Texture = imageId
+					emit.Rate = 200
+					emit.Parent = head
+				end
+			end
+		end
+	end)
+	
+end
+coroutine.wrap(GARV_fake_script)()
+local function UXKPWM_fake_script() -- Lain.Script 
+	local script = Instance.new('Script', Lain)
+
+	local Players = game:GetService("Players")
+	
+	script.Parent.MouseButton1Click:Connect(function()
+		for _, v in pairs(workspace:GetDescendants()) do
+			
+			if v:IsA("BasePart") then
+				local emitParent = v
+				
+				local model = v:FindFirstAncestorOfClass("Model")
+				local player = model and Players:GetPlayerFromCharacter(model)
+				
+				if player then
+					if v.Name ~= "Head" then
+						continue
+					end
+					emitParent = v
+				end
+				
+				local emit = Instance.new("ParticleEmitter")
+				emit.Parent = emitParent
+				emit.Texture = "rbxassetid://17813642497"
+				
+				emit.Rate = 1.5
+				emit.Lifetime = NumberRange.new(7, 8)
+				emit.Speed = NumberRange.new(5, 7)
+				
+				emit.Size = NumberSequence.new(4)
+			end
+		end
+	end)
+	
+end
+coroutine.wrap(UXKPWM_fake_script)()
+local function WLMDK_fake_script() -- kr1ptkidddGuiV2.LocalScript 
+	local script = Instance.new('LocalScript', kr1ptkidddGuiV2)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local kr1ptkidddGuiV2 = Instance.new("ScreenGui")
+		local MainFrame = Instance.new("Frame")
+		local ScrollingFrame = Instance.new("ScrollingFrame")
+		local UIGridLayout = Instance.new("UIGridLayout")
+		local Skybox = Instance.new("TextButton")
+		local Decalspam = Instance.new("TextButton")
+		local Particles = Instance.new("TextButton")
+		local Message = Instance.new("TextButton")
+		local Hint = Instance.new("TextButton")
+		local _6666 = Instance.new("TextButton")
+		local Titles = Instance.new("TextButton")
+		local Unanchorall = Instance.new("TextButton")
+		local AnchorAll = Instance.new("TextButton")
+		local Flood = Instance.new("TextButton")
+		local ClearTerrain = Instance.new("TextButton")
+		local ClearWorkspace = Instance.new("TextButton")
+		local Jumpscare = Instance.new("TextButton")
+		local ShutDown = Instance.new("TextButton")
+		local RainingParts = Instance.new("TextButton")
+		local Disco = Instance.new("TextButton")
+		local Leaderstats = Instance.new("TextButton")
+		local Polandspam = Instance.new("TextButton")
+		local RandomColors = Instance.new("TextButton")
+		local ExplodeRandom = Instance.new("TextButton")
+		local Rainfire = Instance.new("TextButton")
+		local TacoRain = Instance.new("TextButton")
+		local CrashServer = Instance.new("TextButton")
+		local RainingToads = Instance.new("TextButton")
+		local x1x1x1Theme = Instance.new("TextButton")
+		local g00byTheme = Instance.new("TextButton")
+		local c00lkiddTheme = Instance.new("TextButton")
+		local ShorkPhonk = Instance.new("TextButton")
+		local RainingTacos = Instance.new("TextButton")
+		local ParadiseFalls = Instance.new("TextButton")
+		local LifeInAnElevator = Instance.new("TextButton")
+		local Jumpstyle = Instance.new("TextButton")
+		local GangstasParadiseRemix = Instance.new("TextButton")
+		local GangstasParadiseRemix_2 = Instance.new("TextButton")
+		local EagleTheme = Instance.new("TextButton")
+		local DistortAll = Instance.new("TextButton")
+		local UIAspectRatioConstraint = Instance.new("UIAspectRatioConstraint")
+		local kr1ptkiddTheme = Instance.new("TextButton")
+		local kr1ptkiddGuiV1 = Instance.new("TextButton")
+		local Title = Instance.new("TextLabel")
+		
+		kr1ptkidddGuiV2.Name = "kr1ptkidddGuiV2"
+		kr1ptkidddGuiV2.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+		kr1ptkidddGuiV2.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+		kr1ptkidddGuiV2.ResetOnSpawn = false
+		
+		MainFrame.Name = "MainFrame"
+		MainFrame.Parent = kr1ptkidddGuiV2
+		MainFrame.BackgroundColor3 = Color3.fromRGB(40, 40, 40)
+		MainFrame.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		MainFrame.BorderSizePixel = 3
+		MainFrame.Position = UDim2.new(0.13605015, 0, 0.232704401, 0)
+		MainFrame.Size = UDim2.new(0.420062691, 0, 0.402515709, 0)
+		
+		ScrollingFrame.Parent = MainFrame
+		ScrollingFrame.Active = true
+		ScrollingFrame.BackgroundColor3 = Color3.fromRGB(40, 40, 40)
+		ScrollingFrame.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		ScrollingFrame.BorderSizePixel = 2
+		ScrollingFrame.Position = UDim2.new(-4.55486244e-08, 0, 0.155555531, 0)
+		ScrollingFrame.Size = UDim2.new(1.00000012, 0, 0.844444454, 0)
+		ScrollingFrame.CanvasPosition = Vector2.new(0, 429.777771)
+		ScrollingFrame.CanvasSize = UDim2.new(0, 0, 3, 0)
+		
+		UIGridLayout.Parent = ScrollingFrame
+		UIGridLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+		UIGridLayout.SortOrder = Enum.SortOrder.LayoutOrder
+		UIGridLayout.CellPadding = UDim2.new(0, 10, 0, 10)
+		UIGridLayout.CellSize = UDim2.new(0.279000014, 0, 0.0460000001, 0)
+		
+		Skybox.Name = "Skybox"
+		Skybox.Parent = ScrollingFrame
+		Skybox.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Skybox.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Skybox.BorderSizePixel = 2
+		Skybox.Size = UDim2.new(0, 200, 0, 50)
+		Skybox.Font = Enum.Font.SourceSans
+		Skybox.Text = "kr1ptkiddd-SkyBox"
+		Skybox.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Skybox.TextScaled = true
+		Skybox.TextSize = 14.000
+		Skybox.TextWrapped = true
+		
+		Decalspam.Name = "Decalspam"
+		Decalspam.Parent = ScrollingFrame
+		Decalspam.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Decalspam.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Decalspam.BorderSizePixel = 2
+		Decalspam.Size = UDim2.new(0, 200, 0, 50)
+		Decalspam.Font = Enum.Font.SourceSans
+		Decalspam.Text = "kr1ptkiddd-DecalSpam"
+		Decalspam.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Decalspam.TextScaled = true
+		Decalspam.TextSize = 14.000
+		Decalspam.TextWrapped = true
+		
+		Particles.Name = "Particles"
+		Particles.Parent = ScrollingFrame
+		Particles.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Particles.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Particles.BorderSizePixel = 2
+		Particles.Size = UDim2.new(0, 200, 0, 50)
+		Particles.Font = Enum.Font.SourceSans
+		Particles.Text = "kr1ptkiddd-Particles"
+		Particles.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Particles.TextScaled = true
+		Particles.TextSize = 14.000
+		Particles.TextWrapped = true
+		
+		Message.Name = "Message"
+		Message.Parent = ScrollingFrame
+		Message.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Message.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Message.BorderSizePixel = 2
+		Message.Size = UDim2.new(0, 200, 0, 50)
+		Message.Font = Enum.Font.SourceSans
+		Message.Text = "kr1ptkiddd-Message"
+		Message.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Message.TextScaled = true
+		Message.TextSize = 14.000
+		Message.TextWrapped = true
+		
+		Hint.Name = "Hint"
+		Hint.Parent = ScrollingFrame
+		Hint.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Hint.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Hint.BorderSizePixel = 2
+		Hint.Size = UDim2.new(0, 200, 0, 50)
+		Hint.Font = Enum.Font.SourceSans
+		Hint.Text = "kr1ptkiddd-Hint"
+		Hint.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Hint.TextScaled = true
+		Hint.TextSize = 14.000
+		Hint.TextWrapped = true
+		
+		_6666.Name = "_6666"
+		_6666.Parent = ScrollingFrame
+		_6666.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		_6666.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		_6666.BorderSizePixel = 2
+		_6666.Size = UDim2.new(0, 200, 0, 50)
+		_6666.Font = Enum.Font.SourceSans
+		_6666.Text = "kr1ptkiddd-666"
+		_6666.TextColor3 = Color3.fromRGB(176, 255, 250)
+		_6666.TextScaled = true
+		_6666.TextSize = 14.000
+		_6666.TextWrapped = true
+		
+		Titles.Name = "Titles"
+		Titles.Parent = ScrollingFrame
+		Titles.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Titles.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Titles.BorderSizePixel = 2
+		Titles.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		Titles.Size = UDim2.new(0, 200, 0, 50)
+		Titles.Font = Enum.Font.SourceSans
+		Titles.Text = "kr1ptkiddd-Titles"
+		Titles.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Titles.TextScaled = true
+		Titles.TextSize = 14.000
+		Titles.TextWrapped = true
+		
+		Unanchorall.Name = "Unanchorall"
+		Unanchorall.Parent = ScrollingFrame
+		Unanchorall.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Unanchorall.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Unanchorall.BorderSizePixel = 2
+		Unanchorall.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		Unanchorall.Size = UDim2.new(0, 200, 0, 50)
+		Unanchorall.Font = Enum.Font.SourceSans
+		Unanchorall.Text = "kr1ptkiddd-UnAnchorAll"
+		Unanchorall.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Unanchorall.TextScaled = true
+		Unanchorall.TextSize = 14.000
+		Unanchorall.TextWrapped = true
+		
+		AnchorAll.Name = "AnchorAll"
+		AnchorAll.Parent = ScrollingFrame
+		AnchorAll.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		AnchorAll.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		AnchorAll.BorderSizePixel = 2
+		AnchorAll.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		AnchorAll.Size = UDim2.new(0, 200, 0, 50)
+		AnchorAll.Font = Enum.Font.SourceSans
+		AnchorAll.Text = "kr1ptkiddd-AnchorAll"
+		AnchorAll.TextColor3 = Color3.fromRGB(176, 255, 250)
+		AnchorAll.TextScaled = true
+		AnchorAll.TextSize = 14.000
+		AnchorAll.TextWrapped = true
+		
+		Flood.Name = "Flood"
+		Flood.Parent = ScrollingFrame
+		Flood.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Flood.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Flood.BorderSizePixel = 2
+		Flood.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		Flood.Size = UDim2.new(0, 200, 0, 50)
+		Flood.Font = Enum.Font.SourceSans
+		Flood.Text = "kr1ptkiddd-Flood"
+		Flood.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Flood.TextScaled = true
+		Flood.TextSize = 14.000
+		Flood.TextWrapped = true
+		
+		ClearTerrain.Name = "ClearTerrain"
+		ClearTerrain.Parent = ScrollingFrame
+		ClearTerrain.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		ClearTerrain.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		ClearTerrain.BorderSizePixel = 2
+		ClearTerrain.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		ClearTerrain.Size = UDim2.new(0, 200, 0, 50)
+		ClearTerrain.Font = Enum.Font.SourceSans
+		ClearTerrain.Text = "kr1ptkiddd-ClearTerrain"
+		ClearTerrain.TextColor3 = Color3.fromRGB(176, 255, 250)
+		ClearTerrain.TextScaled = true
+		ClearTerrain.TextSize = 14.000
+		ClearTerrain.TextWrapped = true
+		
+		ClearWorkspace.Name = "ClearWorkspace"
+		ClearWorkspace.Parent = ScrollingFrame
+		ClearWorkspace.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		ClearWorkspace.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		ClearWorkspace.BorderSizePixel = 2
+		ClearWorkspace.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		ClearWorkspace.Size = UDim2.new(0, 200, 0, 50)
+		ClearWorkspace.Font = Enum.Font.SourceSans
+		ClearWorkspace.Text = "kr1ptkiddd-ClearWorkspace"
+		ClearWorkspace.TextColor3 = Color3.fromRGB(176, 255, 250)
+		ClearWorkspace.TextScaled = true
+		ClearWorkspace.TextSize = 14.000
+		ClearWorkspace.TextWrapped = true
+		
+		Jumpscare.Name = "Jumpscare"
+		Jumpscare.Parent = ScrollingFrame
+		Jumpscare.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Jumpscare.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Jumpscare.BorderSizePixel = 2
+		Jumpscare.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		Jumpscare.Size = UDim2.new(0, 200, 0, 50)
+		Jumpscare.Font = Enum.Font.SourceSans
+		Jumpscare.Text = "kr1ptkiddd-Jumpscare"
+		Jumpscare.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Jumpscare.TextScaled = true
+		Jumpscare.TextSize = 14.000
+		Jumpscare.TextWrapped = true
+		
+		ShutDown.Name = "ShutDown"
+		ShutDown.Parent = ScrollingFrame
+		ShutDown.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		ShutDown.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		ShutDown.BorderSizePixel = 2
+		ShutDown.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		ShutDown.Size = UDim2.new(0, 200, 0, 50)
+		ShutDown.Font = Enum.Font.SourceSans
+		ShutDown.Text = "kr1ptkiddd-ShutDown"
+		ShutDown.TextColor3 = Color3.fromRGB(176, 255, 250)
+		ShutDown.TextScaled = true
+		ShutDown.TextSize = 14.000
+		ShutDown.TextWrapped = true
+		
+		RainingParts.Name = "RainingParts"
+		RainingParts.Parent = ScrollingFrame
+		RainingParts.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		RainingParts.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		RainingParts.BorderSizePixel = 2
+		RainingParts.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		RainingParts.Size = UDim2.new(0, 200, 0, 50)
+		RainingParts.Font = Enum.Font.SourceSans
+		RainingParts.Text = "kr1ptkiddd-RainingParts"
+		RainingParts.TextColor3 = Color3.fromRGB(176, 255, 250)
+		RainingParts.TextScaled = true
+		RainingParts.TextSize = 14.000
+		RainingParts.TextWrapped = true
+		
+		Disco.Name = "Disco"
+		Disco.Parent = ScrollingFrame
+		Disco.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Disco.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Disco.BorderSizePixel = 2
+		Disco.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		Disco.Size = UDim2.new(0, 200, 0, 50)
+		Disco.Font = Enum.Font.SourceSans
+		Disco.Text = "kr1ptkiddd-Disco"
+		Disco.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Disco.TextScaled = true
+		Disco.TextSize = 14.000
+		Disco.TextWrapped = true
+		
+		Leaderstats.Name = "Leaderstats"
+		Leaderstats.Parent = ScrollingFrame
+		Leaderstats.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Leaderstats.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Leaderstats.BorderSizePixel = 2
+		Leaderstats.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		Leaderstats.Size = UDim2.new(0, 200, 0, 50)
+		Leaderstats.Font = Enum.Font.SourceSans
+		Leaderstats.Text = "kr1ptkiddd-AddLeaderstats"
+		Leaderstats.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Leaderstats.TextScaled = true
+		Leaderstats.TextSize = 14.000
+		Leaderstats.TextWrapped = true
+		
+		Polandspam.Name = "Polandspam"
+		Polandspam.Parent = ScrollingFrame
+		Polandspam.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Polandspam.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Polandspam.BorderSizePixel = 2
+		Polandspam.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		Polandspam.Size = UDim2.new(0, 200, 0, 50)
+		Polandspam.Font = Enum.Font.SourceSans
+		Polandspam.Text = "kr1ptkiddd-PolandSpam"
+		Polandspam.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Polandspam.TextScaled = true
+		Polandspam.TextSize = 14.000
+		Polandspam.TextWrapped = true
+		
+		RandomColors.Name = "RandomColors"
+		RandomColors.Parent = ScrollingFrame
+		RandomColors.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		RandomColors.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		RandomColors.BorderSizePixel = 2
+		RandomColors.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		RandomColors.Size = UDim2.new(0, 200, 0, 50)
+		RandomColors.Font = Enum.Font.SourceSans
+		RandomColors.Text = "kr1ptkiddd-RandomColors"
+		RandomColors.TextColor3 = Color3.fromRGB(176, 255, 250)
+		RandomColors.TextScaled = true
+		RandomColors.TextSize = 14.000
+		RandomColors.TextWrapped = true
+		
+		ExplodeRandom.Name = "ExplodeRandom"
+		ExplodeRandom.Parent = ScrollingFrame
+		ExplodeRandom.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		ExplodeRandom.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		ExplodeRandom.BorderSizePixel = 2
+		ExplodeRandom.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		ExplodeRandom.Size = UDim2.new(0, 200, 0, 50)
+		ExplodeRandom.Font = Enum.Font.SourceSans
+		ExplodeRandom.Text = "kr1ptkiddd-ExplodeRandom"
+		ExplodeRandom.TextColor3 = Color3.fromRGB(176, 255, 250)
+		ExplodeRandom.TextScaled = true
+		ExplodeRandom.TextSize = 14.000
+		ExplodeRandom.TextWrapped = true
+		
+		Rainfire.Name = "Rainfire"
+		Rainfire.Parent = ScrollingFrame
+		Rainfire.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Rainfire.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Rainfire.BorderSizePixel = 2
+		Rainfire.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		Rainfire.Size = UDim2.new(0, 200, 0, 50)
+		Rainfire.Font = Enum.Font.SourceSans
+		Rainfire.Text = "kr1ptkiddd-FireRain"
+		Rainfire.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Rainfire.TextScaled = true
+		Rainfire.TextSize = 14.000
+		Rainfire.TextWrapped = true
+		
+		TacoRain.Name = "TacoRain"
+		TacoRain.Parent = ScrollingFrame
+		TacoRain.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		TacoRain.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		TacoRain.BorderSizePixel = 2
+		TacoRain.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		TacoRain.Size = UDim2.new(0, 200, 0, 50)
+		TacoRain.Font = Enum.Font.SourceSans
+		TacoRain.Text = "kr1ptkiddd-TacoRain"
+		TacoRain.TextColor3 = Color3.fromRGB(176, 255, 250)
+		TacoRain.TextScaled = true
+		TacoRain.TextSize = 14.000
+		TacoRain.TextWrapped = true
+		
+		CrashServer.Name = "CrashServer"
+		CrashServer.Parent = ScrollingFrame
+		CrashServer.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		CrashServer.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		CrashServer.BorderSizePixel = 2
+		CrashServer.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		CrashServer.Size = UDim2.new(0, 200, 0, 50)
+		CrashServer.Font = Enum.Font.SourceSans
+		CrashServer.Text = "kr1ptkiddd-CrashServer"
+		CrashServer.TextColor3 = Color3.fromRGB(176, 255, 250)
+		CrashServer.TextScaled = true
+		CrashServer.TextSize = 14.000
+		CrashServer.TextWrapped = true
+		
+		RainingToads.Name = "RainingToads"
+		RainingToads.Parent = ScrollingFrame
+		RainingToads.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		RainingToads.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		RainingToads.BorderSizePixel = 2
+		RainingToads.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		RainingToads.Size = UDim2.new(0, 200, 0, 50)
+		RainingToads.Font = Enum.Font.SourceSans
+		RainingToads.Text = "kr1ptkiddd-RainingToads"
+		RainingToads.TextColor3 = Color3.fromRGB(176, 255, 250)
+		RainingToads.TextScaled = true
+		RainingToads.TextSize = 14.000
+		RainingToads.TextWrapped = true
+		
+		x1x1x1Theme.Name = "x1x1x1Theme"
+		x1x1x1Theme.Parent = ScrollingFrame
+		x1x1x1Theme.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		x1x1x1Theme.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		x1x1x1Theme.BorderSizePixel = 2
+		x1x1x1Theme.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		x1x1x1Theme.Size = UDim2.new(0, 200, 0, 50)
+		x1x1x1Theme.Font = Enum.Font.SourceSans
+		x1x1x1Theme.Text = "1x1x1x1 Theme"
+		x1x1x1Theme.TextColor3 = Color3.fromRGB(176, 255, 250)
+		x1x1x1Theme.TextScaled = true
+		x1x1x1Theme.TextSize = 14.000
+		x1x1x1Theme.TextWrapped = true
+		
+		g00byTheme.Name = "g00byTheme"
+		g00byTheme.Parent = ScrollingFrame
+		g00byTheme.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		g00byTheme.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		g00byTheme.BorderSizePixel = 2
+		g00byTheme.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		g00byTheme.Size = UDim2.new(0, 200, 0, 50)
+		g00byTheme.Font = Enum.Font.SourceSans
+		g00byTheme.Text = "g00byd0lan Theme"
+		g00byTheme.TextColor3 = Color3.fromRGB(176, 255, 250)
+		g00byTheme.TextScaled = true
+		g00byTheme.TextSize = 14.000
+		g00byTheme.TextWrapped = true
+		
+		c00lkiddTheme.Name = "c00lkiddTheme"
+		c00lkiddTheme.Parent = ScrollingFrame
+		c00lkiddTheme.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		c00lkiddTheme.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		c00lkiddTheme.BorderSizePixel = 2
+		c00lkiddTheme.Position = UDim2.new(0.360500008, 0, 0.338472277, 0)
+		c00lkiddTheme.Size = UDim2.new(0, 215, 0, 48)
+		c00lkiddTheme.Font = Enum.Font.SourceSans
+		c00lkiddTheme.Text = "c00lkidd Theme"
+		c00lkiddTheme.TextColor3 = Color3.fromRGB(176, 255, 250)
+		c00lkiddTheme.TextScaled = true
+		c00lkiddTheme.TextSize = 14.000
+		c00lkiddTheme.TextWrapped = true
+		
+		ShorkPhonk.Name = "ShorkPhonk"
+		ShorkPhonk.Parent = ScrollingFrame
+		ShorkPhonk.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		ShorkPhonk.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		ShorkPhonk.BorderSizePixel = 2
+		ShorkPhonk.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		ShorkPhonk.Size = UDim2.new(0, 200, 0, 50)
+		ShorkPhonk.Font = Enum.Font.SourceSans
+		ShorkPhonk.Text = "ShortPhonk"
+		ShorkPhonk.TextColor3 = Color3.fromRGB(176, 255, 250)
+		ShorkPhonk.TextScaled = true
+		ShorkPhonk.TextSize = 14.000
+		ShorkPhonk.TextWrapped = true
+		
+		RainingTacos.Name = "RainingTacos"
+		RainingTacos.Parent = ScrollingFrame
+		RainingTacos.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		RainingTacos.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		RainingTacos.BorderSizePixel = 2
+		RainingTacos.Position = UDim2.new(0.360500008, 0, 0.338472277, 0)
+		RainingTacos.Size = UDim2.new(0, 215, 0, 48)
+		RainingTacos.Font = Enum.Font.SourceSans
+		RainingTacos.Text = "Raining Tacos"
+		RainingTacos.TextColor3 = Color3.fromRGB(176, 255, 250)
+		RainingTacos.TextScaled = true
+		RainingTacos.TextSize = 14.000
+		RainingTacos.TextWrapped = true
+		
+		ParadiseFalls.Name = "ParadiseFalls"
+		ParadiseFalls.Parent = ScrollingFrame
+		ParadiseFalls.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		ParadiseFalls.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		ParadiseFalls.BorderSizePixel = 2
+		ParadiseFalls.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		ParadiseFalls.Size = UDim2.new(0, 200, 0, 50)
+		ParadiseFalls.Font = Enum.Font.SourceSans
+		ParadiseFalls.Text = "Paradise Falls"
+		ParadiseFalls.TextColor3 = Color3.fromRGB(176, 255, 250)
+		ParadiseFalls.TextScaled = true
+		ParadiseFalls.TextSize = 14.000
+		ParadiseFalls.TextWrapped = true
+		
+		LifeInAnElevator.Name = "LifeInAnElevator"
+		LifeInAnElevator.Parent = ScrollingFrame
+		LifeInAnElevator.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		LifeInAnElevator.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		LifeInAnElevator.BorderSizePixel = 2
+		LifeInAnElevator.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		LifeInAnElevator.Size = UDim2.new(0, 200, 0, 50)
+		LifeInAnElevator.Font = Enum.Font.SourceSans
+		LifeInAnElevator.Text = "Life in an Elevator"
+		LifeInAnElevator.TextColor3 = Color3.fromRGB(176, 255, 250)
+		LifeInAnElevator.TextScaled = true
+		LifeInAnElevator.TextSize = 14.000
+		LifeInAnElevator.TextWrapped = true
+		
+		Jumpstyle.Name = "Jumpstyle"
+		Jumpstyle.Parent = ScrollingFrame
+		Jumpstyle.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Jumpstyle.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		Jumpstyle.BorderSizePixel = 2
+		Jumpstyle.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		Jumpstyle.Size = UDim2.new(0, 200, 0, 50)
+		Jumpstyle.Font = Enum.Font.SourceSans
+		Jumpstyle.Text = "Jumpstyle"
+		Jumpstyle.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Jumpstyle.TextScaled = true
+		Jumpstyle.TextSize = 14.000
+		Jumpstyle.TextWrapped = true
+		
+		GangstasParadiseRemix.Name = "GangstasParadiseRemix"
+		GangstasParadiseRemix.Parent = ScrollingFrame
+		GangstasParadiseRemix.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		GangstasParadiseRemix.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		GangstasParadiseRemix.BorderSizePixel = 2
+		GangstasParadiseRemix.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		GangstasParadiseRemix.Size = UDim2.new(0, 200, 0, 50)
+		GangstasParadiseRemix.Font = Enum.Font.SourceSans
+		GangstasParadiseRemix.Text = "Gangsta's Paradise Funny Remix"
+		GangstasParadiseRemix.TextColor3 = Color3.fromRGB(176, 255, 250)
+		GangstasParadiseRemix.TextScaled = true
+		GangstasParadiseRemix.TextSize = 14.000
+		GangstasParadiseRemix.TextWrapped = true
+		
+		GangstasParadiseRemix_2.Name = "GangstasParadiseRemix"
+		GangstasParadiseRemix_2.Parent = ScrollingFrame
+		GangstasParadiseRemix_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		GangstasParadiseRemix_2.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		GangstasParadiseRemix_2.BorderSizePixel = 2
+		GangstasParadiseRemix_2.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		GangstasParadiseRemix_2.Size = UDim2.new(0, 200, 0, 50)
+		GangstasParadiseRemix_2.Font = Enum.Font.SourceSans
+		GangstasParadiseRemix_2.Text = "Distort All"
+		GangstasParadiseRemix_2.TextColor3 = Color3.fromRGB(176, 255, 250)
+		GangstasParadiseRemix_2.TextScaled = true
+		GangstasParadiseRemix_2.TextSize = 14.000
+		GangstasParadiseRemix_2.TextWrapped = true
+		
+		EagleTheme.Name = "EagleTheme"
+		EagleTheme.Parent = ScrollingFrame
+		EagleTheme.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		EagleTheme.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		EagleTheme.BorderSizePixel = 2
+		EagleTheme.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		EagleTheme.Size = UDim2.new(0, 200, 0, 50)
+		EagleTheme.Font = Enum.Font.SourceSans
+		EagleTheme.Text = "Eagle_Reborned Theme"
+		EagleTheme.TextColor3 = Color3.fromRGB(176, 255, 250)
+		EagleTheme.TextScaled = true
+		EagleTheme.TextSize = 14.000
+		EagleTheme.TextWrapped = true
+		
+		DistortAll.Name = "DistortAll"
+		DistortAll.Parent = ScrollingFrame
+		DistortAll.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		DistortAll.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		DistortAll.BorderSizePixel = 2
+		DistortAll.Position = UDim2.new(0.0561269037, 0, 0.184812501, 0)
+		DistortAll.Size = UDim2.new(0, 200, 0, 50)
+		DistortAll.Font = Enum.Font.SourceSans
+		DistortAll.Text = "Distort All"
+		DistortAll.TextColor3 = Color3.fromRGB(176, 255, 250)
+		DistortAll.TextScaled = true
+		DistortAll.TextSize = 14.000
+		DistortAll.TextWrapped = true
+		
+		UIAspectRatioConstraint.Parent = MainFrame
+		UIAspectRatioConstraint.AspectRatio = 2.094
+		
+		kr1ptkiddTheme.Name = "kr1ptkiddTheme"
+		kr1ptkiddTheme.Parent = MainFrame
+		kr1ptkiddTheme.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		kr1ptkiddTheme.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		kr1ptkiddTheme.BorderSizePixel = 2
+		kr1ptkiddTheme.Position = UDim2.new(0.00899999961, 0, 0.0189999994, 0)
+		kr1ptkiddTheme.Size = UDim2.new(0.202985078, 0, 0.112499997, 0)
+		kr1ptkiddTheme.Font = Enum.Font.SourceSans
+		kr1ptkiddTheme.Text = "kr1ptkidd-Theme"
+		kr1ptkiddTheme.TextColor3 = Color3.fromRGB(176, 255, 250)
+		kr1ptkiddTheme.TextScaled = true
+		kr1ptkiddTheme.TextSize = 14.000
+		kr1ptkiddTheme.TextWrapped = true
+		
+		kr1ptkiddGuiV1.Name = "kr1ptkiddGuiV1"
+		kr1ptkiddGuiV1.Parent = MainFrame
+		kr1ptkiddGuiV1.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		kr1ptkiddGuiV1.BorderColor3 = Color3.fromRGB(0, 255, 255)
+		kr1ptkiddGuiV1.BorderSizePixel = 2
+		kr1ptkiddGuiV1.Position = UDim2.new(0.783626914, 0, 0.019000005, 0)
+		kr1ptkiddGuiV1.Size = UDim2.new(0.202985078, 0, 0.112499997, 0)
+		kr1ptkiddGuiV1.Font = Enum.Font.SourceSans
+		kr1ptkiddGuiV1.Text = "kr1ptkidd-GuiV1"
+		kr1ptkiddGuiV1.TextColor3 = Color3.fromRGB(176, 255, 250)
+		kr1ptkiddGuiV1.TextScaled = true
+		kr1ptkiddGuiV1.TextSize = 14.000
+		kr1ptkiddGuiV1.TextWrapped = true
+		
+		Title.Name = "Title"
+		Title.Parent = MainFrame
+		Title.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+		Title.BackgroundTransparency = 1.000
+		Title.BorderColor3 = Color3.fromRGB(0, 0, 0)
+		Title.BorderSizePixel = 0
+		Title.Position = UDim2.new(0.235820889, 0, 0.0190000534, 0)
+		Title.Size = UDim2.new(0.522388041, 0, 0.109375, 0)
+		Title.Font = Enum.Font.SourceSans
+		Title.Text = "kr1ptkiddd Gui V2 (by kr1ptkiddd)"
+		Title.TextColor3 = Color3.fromRGB(176, 255, 250)
+		Title.TextScaled = true
+		Title.TextSize = 14.000
+		Title.TextWrapped = true
+		
+		local UIS = game:GetService('UserInputService')
+		local frame = MainFrame
+		local dragToggle = nil
+		local dragSpeed = 0.25
+		local dragStart = nil
+		local startPos = nil
+		
+		local function updateInput(input)
+			local delta = input.Position - dragStart
+			local position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X,
+				startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+			game:GetService('TweenService'):Create(frame, TweenInfo.new(dragSpeed), {Position = position}):Play()
+		end
+		
+		frame.InputBegan:Connect(function(input)
+			if (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) then 
+				dragToggle = true
+				dragStart = input.Position
+				startPos = frame.Position
+				input.Changed:Connect(function()
+					if input.UserInputState == Enum.UserInputState.End then
+						dragToggle = false
+					end
+				end)
+			end
+		end)
+		
+		UIS.InputChanged:Connect(function(input)
+			if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+				if dragToggle then
+					updateInput(input)
+				end
+			end
+		end)
+		
+		Skybox.MouseButton1Click:Connect(function()
+			s = Instance.new("Sky")
+			s.Name = "Sky"
+			s.Parent = game.Lighting
+			s.SkyboxBk = "http://www.roblox.com/asset/?id=111188393488393"
+			s.SkyboxDn = "http://www.roblox.com/asset/?id=111188393488393"
+			s.SkyboxFt = "http://www.roblox.com/asset/?id=111188393488393"
+			s.SkyboxLf = "http://www.roblox.com/asset/?id=111188393488393"
+			s.SkyboxRt = "http://www.roblox.com/asset/?id=111188393488393"
+			s.SkyboxUp = "http://www.roblox.com/asset/?id=111188393488393"
+			game.Lighting.ClockTime = 12
+		end)
+		
+		Decalspam.MouseButton1Click:Connect(function()
+			function exPro(root)
+				for _, v in pairs(root:GetDescendants()) do
+					if v:IsA("Decal") and v.Texture ~= "http://www.roblox.com/asset/?id=111188393488393" then
+						v.Parent = nil
+					elseif v:IsA("BasePart") then
+						v.Material = "Plastic"
+						v.Transparency = 0
+						local One = Instance.new("Decal", v)
+						local Two = Instance.new("Decal", v)
+						local Three = Instance.new("Decal", v)
+						local Four = Instance.new("Decal", v)
+						local Five = Instance.new("Decal", v)
+						local Six = Instance.new("Decal", v)
+						One.Texture = "http://www.roblox.com/asset/?id=111188393488393"
+						Two.Texture = "http://www.roblox.com/asset/?id=111188393488393" 
+						Three.Texture = "http://www.roblox.com/asset/?id=111188393488393" 
+						Four.Texture = "http://www.roblox.com/asset/?id=111188393488393" 
+						Five.Texture = "http://www.roblox.com/asset/?id=111188393488393" 
+						Six.Texture = "http://www.roblox.com/asset/?id=111188393488393"
+						One.Face = "Front"
+						Two.Face = "Back"
+						Three.Face = "Right"
+						Four.Face = "Left"
+						Five.Face = "Top"
+						Six.Face = "Bottom"
+						if v.Name == "HumanoidRootPart" then
+							v.Transparency = 1
+						end
+					end
+					exPro(v)
+				end
+			end
+			function asdf(root)
+				for _, v in pairs(root:GetChildren()) do
+					asdf(v)
+				end
+			end
+			exPro(game.Workspace)
+			asdf(game.Workspace)
+		end)
+		
+		Particles.MouseButton1Click:Connect(function()
+			for _, v in pairs(workspace:GetDescendants()) do
+				if v:IsA("BasePart") then
+					local emit = Instance.new("ParticleEmitter", v)
+					emit.Texture = "rbxassetid://111188393488393"
+					emit.Rate = 50
+				end
+			end
+		end)
+		
+		Message.MouseButton1Click:Connect(function()
+			local m = Instance.new("Message", workspace)
+			m.Text = "Team kr1ptkiddd. Join Today NOW!"
+			wait(6)
+			m:Destroy()
+		end)
+		
+		Hint.MouseButton1Click:Connect(function()
+			local h = Instance.new("Hint", workspace)
+			h.Text = "TEAM KR1PTKIDDD JUST FUCKED THIS GAME MUAHAHA!!"
+		end)
+		
+		_6666.MouseButton1Click:Connect(function()
+			for _, v in pairs(workspace:GetDescendants()) do
+				if v:IsA("Part") or v:IsA("MeshPart") then
+					v.Color3 = Color3.FromRGB(0,0,0)
+					v.BrickColor = BrickColor.new("Black")
+					local emit = Instance.new("Fire", v)
+					emit.Size = 12
+				end 
+			end 
+		end)
+		
+		Unanchorall.MouseButton1Click:Connect(function()
+			for i,v in pairs(game.Workspace:GetDescendants()) do
+				if v:IsA("BasePart") then   
+					v.Anchored = false
+				end
+			end
+			
+			
+			for i,v in pairs(game.ReplicatedStorage:GetDescendants()) do
+				if v:IsA("BasePart") then
+					v.Anchored = false
+				end
+			end
+			
+			
+			for i,v in pairs(game.ReplicatedFirst:GetDescendants()) do
+				if v:IsA("BasePart") then
+					v.Anchored = false
+				end
+			end
+		end)
+		
+		AnchorAll.MouseButton1Click:Connect(function()
+			for i,v in pairs(game.Workspace:GetDescendants()) do
+				if v:IsA("BasePart") then   
+					v.Anchored = true
+				end
+			end
+			
+			
+			for i,v in pairs(game.ReplicatedStorage:GetDescendants()) do
+				if v:IsA("BasePart") then
+					v.Anchored = true
+				end
+			end
+			
+			
+			for i,v in pairs(game.ReplicatedFirst:GetDescendants()) do
+				if v:IsA("BasePart") then
+					v.Anchored = true
+				end
+			end
+		end)
+		
+		Flood.MouseButton1Click:Connect(function()
+			game.Workspace.Terrain:SetCells(Region3int16.new(Vector3int16.new(-100,-100,-100), Vector3int16.new(100,100,100)), 17, "Solid", "X")
+		end)
+		
+		ClearTerrain.MouseButton1Click:Connect(function()
+			game.Workspace.Terrain:Clear()
+		end)
+		
+		ClearWorkspace.MouseButton1Click:Connect(function()
+			for _, v in pairs(workspace:GetDescendants()) do
+				if v:IsA("Part") or v:IsA("MeshPart") then
+					v:Destroy()
+				end
+			end
+		end)
+		
+		ShutDown.MouseButton1Click:Connect(function()
+			
+		end)
+		
+		RainingParts.MouseButton1Click:Connect(function()
+			while wait(0.06) do
+				local shapes = {
+					Enum.PartType.Block,
+					Enum.PartType.Ball,
+					Enum.PartType.Cylinder,
+					Enum.PartType.Wedge,
+					Enum.PartType.CornerWedge
+				}
+				local part = Instance.new("Part")
+				part.Parent = workspace
+				part.Shape = shapes[math.random(1, #shapes)]
+				part.Name = "Block"
+				part.Position = Vector3.new(math.random(-1000, 1000), 500, math.random(-1000, 1000), 500)
+				part.Size = Vector3.new(
+					math.random(5, 80),
+					math.random(5, 80),
+					math.random(5, 80)
+				)
+				part.BrickColor = BrickColor.random()
+			end
+		end)
+		
+		Disco.MouseButton1Click:Connect(function()
+			local Lighting = game:GetService("Lighting")
+			local ColorCorrection = Instance.new("ColorCorrectionEffect", Lighting)
+			
+			function zigzag(X) 
+				return math.acos(math.cos(X*math.pi))/math.pi
+			end
+			
+			local Counter = 0
+			
+			Lighting.TimeOfDay = "12:00"
+			
+			while wait(0.2) do 
+				ColorCorrection.TintColor = Color3.fromHSV(zigzag(Counter),1,1)
+				Lighting.Ambient = Color3.fromHSV(zigzag(Counter),1,1)
+				Counter += 0.1
+			end
+		end)
+		
+		Leaderstats.MouseButton1Click:Connect(function()
+			for _, plr in pairs(game.Players:GetPlayers()) do
+				local ls = Instance.new("Folder", plr) ls.Name = "leaderstats"
+				local value = Instance.new("NumberValue", ls) value.Name = "kr1ptkiddd" value.Value = 100
+			end
+		end)
+		
+		RandomColors.MouseButton1Click:Connect(function()
+			while wait(0.2) do
+				for  i,v in pairs(workspace:GetDescendants()) do
+					if v:IsA("BasePart") then
+						v.BrickColor = BrickColor.random()
+					end
+				end
+			end
+		end)
+		
+		ExplodeRandom.MouseButton1Click:Connect(function()
+			while wait(0.2) do
+				local explode = Instance.new("Explosion", workspace)
+				explode.Position = Vector3.new(math.random(-500, 500), 200, math.random(-500, 500), 200)
+			end
+		end)
+		
+		Rainfire.MouseButton1Click:Connect(function()
+			while wait(0.1) do
+				local part = Instance.new("Part", workspace)
+				part.Transparency = 1
+				part.Position = Vector3.new(math.random(-500, 500), 200, math.random(-500, 500), 200)
+				local fire = Instance.new("Fire", part)
+				fire.Size = 40
+			end
+		end)
+		
+		x1x1x1Theme.MouseButton1Click:Connect(function()
+			local sound = Instance.new("Sound", workspace)
+			sound:Play()
+			sound.Looped = true
+			sound.PlaybackSpeed = 1
+			sound.SoundId = "rbxassetid://139488665764275"
+		end)
+		
+		g00byTheme.MouseButton1Click:Connect(function()
+			local sound = Instance.new("Sound", workspace)
+			sound:Play()
+			sound.Looped = true
+			sound.PlaybackSpeed = 1
+			sound.Volume = 3
+			sound.SoundId = "rbxassetid://1847661821"
+		end)
+		
+		kr1ptkiddTheme.MouseButton1Click:Connect(function()
+			local sound = Instance.new("Sound", workspace)
+			sound:Play()
+			sound.Looped = true
+			sound.PlaybackSpeed = 0.6
+			sound.Volume = 3
+			sound.SoundId = "rbxassetid://1847661821"
+		end)
+		
+		c00lkiddTheme.MouseButton1Click:Connect(function()
+			local sound = Instance.new("Sound", workspace)
+			sound:Play()
+			sound.Looped = true
+			sound.PlaybackSpeed = 0.3
+			sound.Volume = 3
+			sound.SoundId = "rbxassetid://136247552074672"
+		end)
+		
+		RainingTacos.MouseButton1Click:Connect(function()
+			local sound = Instance.new("Sound", workspace)
+			sound:Play()
+			sound.Looped = true
+			sound.PlaybackSpeed = 1
+			sound.Volume = 3
+			sound.SoundId = "rbxassetid://142376088"
+		end)
+		
+		ParadiseFalls.MouseButton1Click:Connect(function()
+			local sound = Instance.new("Sound", workspace)
+			sound:Play()
+			sound.Looped = true
+			sound.PlaybackSpeed = 0.7
+			sound.Volume = 3
+			sound.SoundId = "rbxassetid://1837879082"
+		end)
+		
+		LifeInAnElevator.MouseButton1Click:Connect(function()
+			local sound = Instance.new("Sound", workspace)
+			sound:Play()
+			sound.Looped = true
+			sound.PlaybackSpeed = 0.7
+			sound.Volume = 3
+			sound.SoundId = "rbxassetid://1841647093"
+		end)
+		
+		Jumpstyle.MouseButton1Click:Connect(function()
+			local sound = Instance.new("Sound", workspace)
+			sound:Play()
+			sound.Looped = true
+			sound.PlaybackSpeed = 0.7
+			sound.Volume = 3
+			sound.SoundId = "rbxassetid://94533013083491"
+		end)
+		
+		DistortAll.MouseButton1Click:Connect(function()
+			for _, s in pairs(workspace:GetDescendants()) do
+				if s:IsA("Sound") then
+					local distort = Instance.new("DistortionSoundEffect", s)
+					distort.Level = 0.3
+				end
+			end
+		end)
+	end)
+end
+coroutine.wrap(WLMDK_fake_script)()
+local function RWNZRMB_fake_script() -- Spawn100000000QIParts.Script 
+	local script = Instance.new('Script', Spawn100000000QIParts)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		while wait() do
+			local part = Instance.new("Part", workspace)
+			part.Size = Vector3.new(10, 10, 10)
+			part.Transparency = 1
+			local part = Instance.new("Part", workspace)
+			part.Size = Vector3.new(10, 10, 10)
+			part.Transparency = 1
+			local part = Instance.new("Part", workspace)
+			part.Size = Vector3.new(10, 10, 10)
+			part.Transparency = 1
+		end
+	end)
+end
+coroutine.wrap(RWNZRMB_fake_script)()
+local function JQIY_fake_script() -- c00lkiddifyGui.LocalScript 
+	local script = Instance.new('LocalScript', c00lkiddifyGui)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		-- Gui to Lua
+		-- Version: 3.2
+		
+		-- Instances:
+		
+		local c00lkiddify = Instance.new("ScreenGui")
+		local Frame = Instance.new("Frame")
+		local UIAspectRatioConstraint = Instance.new("UIAspectRatioConstraint")
+		local TextLabel = Instance.new("TextLabel")
+		local UIAspectRatioConstraint_2 = Instance.new("UIAspectRatioConstraint")
+		local TextLabel_2 = Instance.new("TextLabel")
+		local UIAspectRatioConstraint_3 = Instance.new("UIAspectRatioConstraint")
+		local TextButton = Instance.new("TextButton")
+		local UIAspectRatioConstraint_4 = Instance.new("UIAspectRatioConstraint")
+		
+		--Properties:
+		
+		c00lkiddify.Name = "c00lkiddify"
+		c00lkiddify.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+		c00lkiddify.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+		
+		Frame.Parent = c00lkiddify
+		Frame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		Frame.BorderColor3 = Color3.fromRGB(255, 0, 0)
+		Frame.BorderSizePixel = 2
+		Frame.Position = UDim2.new(0.245471582, 0, 0.241635695, 0)
+		Frame.Size = UDim2.new(0.164272323, 0, 0.302354395, 0)
+		
+		UIAspectRatioConstraint.Parent = Frame
+		UIAspectRatioConstraint.AspectRatio = 1.078
+		
+		TextLabel.Parent = Frame
+		TextLabel.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		TextLabel.BorderColor3 = Color3.fromRGB(255, 0, 0)
+		TextLabel.BorderSizePixel = 2
+		TextLabel.Size = UDim2.new(1, 0, 0.192622945, 0)
+		TextLabel.Font = Enum.Font.SourceSans
+		TextLabel.Text = "c00lkiddify Gui"
+		TextLabel.TextColor3 = Color3.fromRGB(255, 0, 0)
+		TextLabel.TextScaled = true
+		TextLabel.TextSize = 14.000
+		TextLabel.TextWrapped = true
+		
+		UIAspectRatioConstraint_2.Parent = TextLabel
+		UIAspectRatioConstraint_2.AspectRatio = 5.596
+		
+		TextLabel_2.Parent = Frame
+		TextLabel_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		TextLabel_2.BorderColor3 = Color3.fromRGB(255, 0, 0)
+		TextLabel_2.BorderSizePixel = 2
+		TextLabel_2.Position = UDim2.new(0, 0, 0.80737704, 0)
+		TextLabel_2.Size = UDim2.new(1, 0, 0.192622945, 0)
+		TextLabel_2.Font = Enum.Font.SourceSans
+		TextLabel_2.Text = "by g00byd0l4n"
+		TextLabel_2.TextColor3 = Color3.fromRGB(255, 0, 0)
+		TextLabel_2.TextScaled = true
+		TextLabel_2.TextSize = 14.000
+		TextLabel_2.TextWrapped = true
+		
+		UIAspectRatioConstraint_3.Parent = TextLabel_2
+		UIAspectRatioConstraint_3.AspectRatio = 5.596
+		
+		TextButton.Parent = Frame
+		TextButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+		TextButton.BorderColor3 = Color3.fromRGB(255, 0, 0)
+		TextButton.BorderSizePixel = 2
+		TextButton.Position = UDim2.new(0.0304182507, 0, 0.225409836, 0)
+		TextButton.Size = UDim2.new(0.931558907, 0, 0.52868855, 0)
+		TextButton.Font = Enum.Font.SourceSans
+		TextButton.Text = "start c00lkiddify"
+		TextButton.TextColor3 = Color3.fromRGB(255, 0, 0)
+		TextButton.TextScaled = true
+		TextButton.TextSize = 14.000
+		TextButton.TextWrapped = true
+		
+		UIAspectRatioConstraint_4.Parent = TextButton
+		UIAspectRatioConstraint_4.AspectRatio = 1.899
+		
+		-- Scripts:
+		
+		local function HRGBB_fake_script() -- TextButton.Script 
+			local script = Instance.new('Script', TextButton)
+			
+			local btn = script.Parent
+			
+			local function startc00lkiddify()
+				s = Instance.new("Sky")
+				s.Name = "Sky"
+				s.Parent = game.Lighting
+				s.SkyboxBk = "http://www.roblox.com/asset/?id=113683131806910"
+				s.SkyboxDn = "http://www.roblox.com/asset/?id=113683131806910"
+				s.SkyboxFt = "http://www.roblox.com/asset/?id=113683131806910"
+				s.SkyboxLf = "http://www.roblox.com/asset/?id=113683131806910"
+				s.SkyboxRt = "http://www.roblox.com/asset/?id=113683131806910"
+				s.SkyboxUp = "http://www.roblox.com/asset/?id=113683131806910"
+				game.Lighting.ClockTime = 12
+				
+				function exPro(root)
+					for _, v in pairs(root:GetDescendants()) do
+						if v:IsA("Decal") and v.Texture ~= "http://www.roblox.com/asset/?id=113683131806910" then
+							v.Parent = nil
+						elseif v:IsA("BasePart") then
+							v.Material = "Plastic"
+							v.Transparency = 0
+							local One = Instance.new("Decal", v)
+							local Two = Instance.new("Decal", v)
+							local Three = Instance.new("Decal", v)
+							local Four = Instance.new("Decal", v)
+							local Five = Instance.new("Decal", v)
+							local Six = Instance.new("Decal", v)
+							One.Texture = "http://www.roblox.com/asset/?id=113683131806910"
+							Two.Texture = "http://www.roblox.com/asset/?id=113683131806910" 
+							Three.Texture = "http://www.roblox.com/asset/?id=113683131806910" 
+							Four.Texture = "http://www.roblox.com/asset/?id=113683131806910" 
+							Five.Texture = "http://www.roblox.com/asset/?id=113683131806910" 
+							Six.Texture = "http://www.roblox.com/asset/?id=113683131806910"
+							One.Face = "Front"
+							Two.Face = "Back"
+							Three.Face = "Right"
+							Four.Face = "Left"
+							Five.Face = "Top"
+							Six.Face = "Bottom"
+							if v.Name == "HumanoidRootPart" then
+								v.Transparency = 1
+							end
+						end
+						exPro(v)
+					end
+				end
+				function asdf(root)
+					for _, v in pairs(root:GetChildren()) do
+						asdf(v)
+					end
+				end
+				exPro(game.Workspace)
+				asdf(game.Workspace)
+				local sound = Instance.new("Sound", workspace)
+				sound:Play()
+				sound.Looped = true
+				sound.PlaybackSpeed = 0.2
+				sound.Volume = 5
+				sound.SoundId = "rbxassetid://95156028272944"
+				
+				for _, v in pairs(workspace:GetDescendants()) do
+					if v:IsA("BasePart") then
+						emit = Instance.new("ParticleEmitter", v)
+						emit.Rate = 50
+						emit.Texture = "rbxassetid://113683131806910"
+					end
+				end
+			end
+			
+			btn.MouseButton1Click:Connect(startc00lkiddify)
+		end
+		coroutine.wrap(HRGBB_fake_script)()
+		local function KFHQU_fake_script() -- Frame.UIDrag 
+			local script = Instance.new('LocalScript', Frame)
+			
+			-- Made by Real_IceyDev (@lceyDex) --
+			-- Simple UI dragger (PC Only/Any device that has a mouse) --
+			
+			local UIS = game:GetService('UserInputService')
+			local frame = script.Parent
+			local dragToggle = nil
+			local dragSpeed = 0.25
+			local dragStart = nil
+			local startPos = nil
+			
+			local function updateInput(input)
+				local delta = input.Position - dragStart
+				local position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X,
+					startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+				game:GetService('TweenService'):Create(frame, TweenInfo.new(dragSpeed), {Position = position}):Play()
+			end
+			
+			frame.InputBegan:Connect(function(input)
+				if (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) then 
+					dragToggle = true
+					dragStart = input.Position
+					startPos = frame.Position
+					input.Changed:Connect(function()
+						if input.UserInputState == Enum.UserInputState.End then
+							dragToggle = false
+						end
+					end)
+				end
+			end)
+			
+			UIS.InputChanged:Connect(function(input)
+				if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+					if dragToggle then
+						updateInput(input)
+					end
+				end
+			end)
+		end
+		coroutine.wrap(KFHQU_fake_script)()
+	end)
+end
+coroutine.wrap(JQIY_fake_script)()
+local function CIER_fake_script() -- spataamusic.Script 
+	local script = Instance.new('Script', spataamusic)
+
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	button.MouseButton1Click:Connect(function()
+		local sound = Instance.new("Sound")
+		sound.SoundId = "rbxassetid://140240856766854"
+		sound.Volume = 1
+		sound.Pitch = 0.23
+		sound.Looped = true
+		sound.Parent = workspace
+		
+		sound:Play()
+	end)
+	
+end
+coroutine.wrap(CIER_fake_script)()
+local function REMKX_fake_script() -- BallRoll.LocalScript 
+	local script = Instance.new('LocalScript', BallRoll)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local UserInputService = game:GetService("UserInputService")
+		local RunService = game:GetService("RunService")
+		local Camera = workspace.CurrentCamera
+		
+		local SPEED_MULTIPLIER = 30
+		local JUMP_POWER = 60
+		local JUMP_GAP = 0.3
+		
+		local character = game.Players.LocalPlayer.Character
+		
+		for i,v in ipairs(character:GetDescendants()) do
+			if v:IsA("BasePart") then
+				v.CanCollide = false
+			end
+		end
+		
+		local ball = character.HumanoidRootPart
+		ball.Shape = Enum.PartType.Ball
+		ball.Size = Vector3.new(5,5,5)
+		local humanoid = character:WaitForChild("Humanoid")
+		local params = RaycastParams.new()
+		params.FilterType = Enum.RaycastFilterType.Blacklist
+		params.FilterDescendantsInstances = {character}
+		
+		local tc = RunService.RenderStepped:Connect(function(delta)
+			ball.CanCollide = true
+			humanoid.PlatformStand = true
+			if UserInputService:GetFocusedTextBox() then return end
+			if UserInputService:IsKeyDown("W") then
+				ball.RotVelocity -= Camera.CFrame.RightVector * delta * SPEED_MULTIPLIER
+			end
+			if UserInputService:IsKeyDown("A") then
+				ball.RotVelocity -= Camera.CFrame.LookVector * delta * SPEED_MULTIPLIER
+			end
+			if UserInputService:IsKeyDown("S") then
+				ball.RotVelocity += Camera.CFrame.RightVector * delta * SPEED_MULTIPLIER
+			end
+			if UserInputService:IsKeyDown("D") then
+				ball.RotVelocity += Camera.CFrame.LookVector * delta * SPEED_MULTIPLIER
+			end
+			--ball.RotVelocity = ball.RotVelocity - Vector3.new(0,ball.RotVelocity.Y/50,0)
+		end)
+		
+		UserInputService.JumpRequest:Connect(function()
+			local result = workspace:Raycast(
+				ball.Position,
+				Vector3.new(
+					0,
+					-((ball.Size.Y/2)+JUMP_GAP),
+					0
+				),
+				params
+			)
+			if result then
+				ball.Velocity = ball.Velocity + Vector3.new(0,JUMP_POWER,0)
+			end
+		end)
+		
+		Camera.CameraSubject = ball
+		humanoid.Died:Connect(function() tc:Disconnect() end)
+	end)
+end
+coroutine.wrap(REMKX_fake_script)()
